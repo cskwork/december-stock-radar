@@ -24,7 +24,8 @@ function stockUrl(id: string, firstId: string) {
   if (id === firstId) url.searchParams.delete('stock'); else url.searchParams.set('stock', id);
   return `${url.pathname}${url.search}`;
 }
-const MOBILE = '(max-width: 760px)';
+// Matches the 47.5em phone breakpoint in globals.css (em follows the reader's text size).
+const MOBILE = '(max-width: 47.5em)';
 
 export default function Dashboard({ research, snapshot, initialStock, horizon }: { research: Research; snapshot: MarketSnapshot; initialStock?: string; horizon: Horizon }) {
   const ids = research.stocks.map(s => s.id);
@@ -136,7 +137,7 @@ export default function Dashboard({ research, snapshot, initialStock, horizon }:
             <span className="horizon-label">관찰 기한 <strong>2026. 12. 31</strong></span>
             <span className="dday">{expired ? '종료' : `D-${horizon.daysLeft}`}</span>
             <span className="sr-only">{expired ? '관찰 기한이 끝났습니다.' : `기한까지 ${horizon.daysLeft}일 남았습니다.`}</span>
-            <div className="window" aria-hidden="true"><span style={{ width: `${progress}%` }}/></div>
+            <progress className="window" max={100} value={progress} aria-hidden="true"/>
             <span className="window-caption">9월 8일 시작 · {horizon.elapsedDays}일째 관찰</span>
           </div>
         </div>
