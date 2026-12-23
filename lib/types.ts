@@ -9,5 +9,11 @@ export type Quote = {
   tradedAt: string; collectedAt: string; marketStatus: string; sourceUrl: string;
 };
 export type NewsItem = { title: string; url: string; publisher: string; publishedAt: string };
-export type MarketItem = { id: string; quote: Quote | null; news: NewsItem[]; quoteError: boolean; newsError: boolean; newsCollectedAt: string | null };
+/** One observed daily close. `date` is the trading day on the stock's own exchange (YYYY-MM-DD). */
+export type DailyClose = { date: string; close: number };
+export type MarketItem = {
+  id: string; quote: Quote | null; news: NewsItem[]; quoteError: boolean; newsError: boolean; newsCollectedAt: string | null;
+  /** Absent in snapshots stored before the period record existed. */
+  history?: DailyClose[]; historyError?: boolean;
+};
 export type MarketSnapshot = { collectedAt: string; items: MarketItem[] };

@@ -6,7 +6,8 @@ export const OBSERVATION_START = '2026-09-08';
 export function seoulDate(now: Date): string {
   return new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);
 }
-function dayNumber(isoDate: string): number {
+/** Whole days since the epoch for a calendar date, for date arithmetic without time zones. */
+export function dayNumber(isoDate: string): number {
   return Math.round(Date.parse(`${isoDate}T00:00:00Z`) / DAY);
 }
 
