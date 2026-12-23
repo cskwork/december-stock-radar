@@ -1,4 +1,4 @@
-import type { NewsItem, Quote, Stock } from './types.ts';
+import type { DailyClose, NewsItem, Quote, Stock } from './types.ts';
 
 export function numberValue(value: unknown): number | null {
   if (typeof value !== 'number' && typeof value !== 'string') return null;
@@ -19,6 +19,32 @@ export function normalizeQuote(data: Record<string, any>, stock: Stock, now = ne
     tradedAt: tradedAt.toISOString(), collectedAt: now.toISOString(), marketStatus: String(data.marketStatus || 'UNKNOWN'),
     sourceUrl: stock.market === 'US' ? `https://m.stock.naver.com/worldstock/stock/${stock.providerCode}/total` : `https://m.stock.naver.com/domestic/stock/${stock.symbol}/total`,
   };
+}
+const RECENT_BARS = 5;
+const IDENTITY_TOLERANCE = 0.01;
+const near = (a: number, b: number) => Math.abs(a - b) <= Math.abs(b) * IDENTITY_TOLERANCE;
+
+/**
+ * Daily closes from `start` on, oldest first.
+ * The chart feed does not say which stock it describes, so it is accepted only when a recent bar
+ * agrees with a quote that already proved its identity (its price, or the previous close it implies).
+ */
+export function normalizeHistory(data: unknown, quote: Quote, start: string, now = new Date()): DailyClose[] {
+  if (!Array.isArray(data)) throw new Error('Invalid price history');
+  const latestDay = now.toISOString().slice(0, 10);
+  const byDate = new Map<string, number>();
+  for (const bar of data) {
+    const date = String(bar?.localDate ?? '').replace(/^(\d{4})(\d{2})(\d{2})$/, '$1-$2-$3');
+    const close = numberValue(bar?.closePrice);
+    // Regular trading never opens before the same date begins in UTC, so a later date is not a real close yet.
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !Number.isFinite(Date.parse(date)) || !close || close <= 0 || date < start || date > latestDay) continue;
+    byDate.set(date, close);
+  }
+  const closes = [...byDate].map(([date, close]) => ({ date, close })).sort((a, b) => a.date.localeCompare(b.date));
+  const previousClose = quote.changePercent === null || quote.changePercent <= -100 ? null : quote.price / (1 + quote.changePercent / 100);
+  const proven = closes.slice(-RECENT_BARS).some(bar => near(bar.close, quote.price) || (previousClose !== null && near(bar.close, previousClose)));
+  if (!proven) throw new Error('Price history does not match the quote');
+  return closes;
 }
 export function safeUrl(value: unknown): string | null {
   try { const u = new URL(String(value)); return u.protocol === 'https:' ? u.href : null; } catch { return null; }

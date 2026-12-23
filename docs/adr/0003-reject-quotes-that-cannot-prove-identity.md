@@ -17,6 +17,8 @@ The quote endpoints are undocumented, and US and KR stocks use different URLs an
 
 `numberValue` keeps `'0'` as 0, and `''`, `null`, and `'--'` become `null`. The thrown error leads to the seed fallback (ADR 0002).
 
+Added 2026-12-23: the daily-close feed does not name its stock at all. `normalizeHistory` accepts it only when one of the last five closes is within 1% of the validated quote's price or of the previous close that quote implies. If the quote was rejected, the history is rejected too.
+
 ## Consequences
 
 - A provider change shows up as `quoteError` instead of a wrong number.

@@ -168,7 +168,13 @@ Square corners everywhere (radius 0). Borders are 1px carbon ink for controls an
 Notebook index tabs joined edge to edge above the ledger's 2px top rule. The active tab is Cover Yellow and rises 3px; counts in 12px pencil gray.
 
 ### Ledger rows
-Grid of rank chip / name + symbol + sector / price + change / chevron. Rank chip is a 34x28 outlined square; selected turns cloth tape with yellow numerals and the row fills Highlighter. Arrow keys, Home and End move through rows.
+Grid of rank chip / name + symbol + sector / change since the watch began / price + daily change / chevron. Under 1050px the period change moves below the name. Rank chip is a 34x28 outlined square; selected turns cloth tape with yellow numerals and the row fills Highlighter. Arrow keys, Home and End move through rows.
+
+### Period chart
+One ink line of daily closes, 2px, with a dashed pencil line at the starting close and a dotted amber line at the review date. The axis always runs to the horizon date, and the days not yet observed stay blank. The readout above the chart follows the pointer, touch or arrow keys; the same closes are in a table below it. Positions are SVG attributes because the CSP blocks inline styles.
+
+### Comparison
+All ten stocks on one percentage scale, grouped by shared business cycle. A gray bar spans the lowest to highest close, and a dot marks the latest close in red (up) or blue (down) with the signed number beside it.
 
 ### Stamps
 Inline bordered labels for collection and review times. Fresh = solid ink border; delayed = dashed amber border over the hatch pattern.
@@ -185,6 +191,6 @@ Inline bordered labels for collection and review times. Fresh = solid ink border
 - **Do** use red for up and blue for down, the Korean market convention.
 
 ### Don't:
-- **Don't** add target prices, projected returns, or decorative charts (PRODUCT.md).
+- **Don't** add target prices, projected returns, or decorative charts (PRODUCT.md). A chart must plot observed closes and stop at the last one.
 - **Don't** round corners or add card grids; rules and fills carry the structure.
 - **Don't** spread Cover Yellow beyond the cover and selection states.
