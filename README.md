@@ -73,7 +73,7 @@ npm run refresh:seed # live collection -> data/market-seed.json (network; exit 1
 
 ## Testing
 
-`npm test` on 2026-12-25 reported **50 passed / 0 failed / 0 skipped**: collection and validation (`tests/data.test.ts`, `tests/history.test.ts`), the period record (`tests/period.test.ts`), ledger order and themes (`tests/ledger.test.ts`), data age and the response guard (`tests/freshness.test.ts`), the address and the remembered order (`tests/view.test.ts`), headline choice, past schedules and source links (`tests/entry.test.ts`), and the countdown (`tests/horizon.test.ts`). The tests run offline; the network is stubbed by replacing `globalThis.fetch`. On the same day, `npm run typecheck` and `npm run build` passed.
+`npm test` on 2026-12-25 reported **54 passed / 0 failed / 0 skipped**: collection and validation (`tests/data.test.ts`, `tests/history.test.ts`), Korean closing prices (`tests/korea.test.ts`), the period record (`tests/period.test.ts`), ledger order and themes (`tests/ledger.test.ts`), data age and the response guard (`tests/freshness.test.ts`), the address and the remembered order (`tests/view.test.ts`), headline choice, past schedules and source links (`tests/entry.test.ts`), and the countdown (`tests/horizon.test.ts`). The tests run offline; the network is stubbed by replacing `globalThis.fetch`. On the same day, `npm run typecheck` and `npm run build` passed.
 
 `npm run check:cache` starts the production build with stubbed providers and runs 20 rounds of "cron, providers down, reader". It fails if any reader does not get the cron's snapshot. It covers the local Next.js cache, not Vercel's.
 
