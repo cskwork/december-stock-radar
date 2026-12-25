@@ -13,6 +13,7 @@ globalThis.fetch = async (input, init) => {
   if (url.includes('news.google.com')) return new Response('<rss><channel><title>stub</title></channel></rss>');
   const today = new Date().toISOString();
   if (url.includes('/chart/')) return Response.json([OBSERVATION_START, today.slice(0, 10)].map(day => ({ localDate: day.replaceAll('-', ''), closePrice: PRICE })));
+  if (url.includes('/price/list')) return Response.json({ result: { hasNext: false, items: [new Date(Date.now() - 86_400_000).toISOString().slice(0, 10), OBSERVATION_START].map(day => ({ tradingDateKst: day, regularMarketClosingPrice: String(PRICE), regularMarketChangeRate: '0' })) } });
   const stock = stocks.find(s => url.includes(`/${s.market === 'US' ? s.providerCode : s.symbol}/`));
   return Response.json({ symbolCode: stock.symbol, itemCode: stock.symbol, closePrice: PRICE, fluctuationsRatio: 0, localTradedAt: today, marketStatus: 'CLOSE' });
 };

@@ -1,5 +1,7 @@
 import { XMLParser } from 'fast-xml-parser';
 import { OBSERVATION_START, seoulDate } from './horizon.ts';
+import { regularBars, regularQuote } from './korea.ts';
+import { newsNames } from './news.ts';
 import { normalizeHistory, normalizeNews, normalizeQuote } from './normalize.ts';
 import type { MarketItem, MarketSnapshot, Stock } from './types.ts';
 
@@ -20,27 +22,53 @@ async function request(url: string): Promise<Response> {
 function quoteUrl(stock: Stock): string {
   return stock.market === 'US' ? `https://api.stock.naver.com/stock/${stock.providerCode}/basic` : `https://m.stock.naver.com/api/stock/${stock.symbol}/basic`;
 }
-function historyUrl(stock: Stock, now: Date): string {
+function usHistoryUrl(stock: Stock, now: Date): string {
   const day = (iso: string) => `${iso.replaceAll('-', '')}0000`;
-  const item = stock.market === 'US' ? `foreign/item/${stock.providerCode}` : `domestic/item/${stock.symbol}`;
-  return `https://api.stock.naver.com/chart/${item}/day?startDateTime=${day(OBSERVATION_START)}&endDateTime=${day(seoulDate(now))}`;
+  return `https://api.stock.naver.com/chart/foreign/item/${stock.providerCode}/day?startDateTime=${day(OBSERVATION_START)}&endDateTime=${day(seoulDate(now))}`;
+}
+const KR_PAGE = 100; // The provider's maximum.
+const KR_MAX_PAGES = 5;
+/** Rows of the daily table that the site links as its source, newest first, back to the observation start. */
+async function fetchKoreanRows(stock: Stock) {
+  const rows: Record<string, unknown>[] = [];
+  let cursor = '';
+  for (let page = 0; page < KR_MAX_PAGES; page++) {
+    const url = `https://m.stock.naver.com/front-api/stock/domestic/price/list?code=${stock.symbol}&size=${KR_PAGE}${cursor && `&cursor=${encodeURIComponent(cursor)}`}`;
+    const { result } = await (await request(url)).json();
+    if (!Array.isArray(result?.items) || !result.items.length) throw new Error('Invalid daily table');
+    rows.push(...result.items);
+    if (String(rows.at(-1)?.tradingDateKst) <= OBSERVATION_START || !result.hasNext || !result.cursor) break;
+    cursor = result.cursor;
+  }
+  return rows;
+}
+/** The quote and the closes a reader sees. The history is proven against the quote exactly as the provider sent it. */
+function fetchPrices(stock: Stock, now: Date) {
+  const basic = request(quoteUrl(stock)).then(r => r.json());
+  const sent = basic.then(data => normalizeQuote(data, stock, now));
+  if (stock.market === 'US') {
+    const bars = request(usHistoryUrl(stock, now)).then(r => r.json());
+    return { quote: sent, history: Promise.all([bars, sent]).then(([rows, quote]) => normalizeHistory(rows, quote, OBSERVATION_START, now)) };
+  }
+  const bars = Promise.all([fetchKoreanRows(stock), basic]).then(([rows, data]) => regularBars(rows, data.stockExchangeType, now));
+  const history = Promise.all([bars, sent]).then(([rows, quote]) => normalizeHistory(rows, quote, OBSERVATION_START, now));
+  // Waits for the proven history, because a close may come from it.
+  const quote = Promise.all([basic, sent, bars, history]).then(([data, raw, rows]) => regularQuote(raw, rows, data.stockExchangeType, now));
+  return { quote, history };
 }
 function newsUrl(stock: Stock): string {
-  const query = `${stock.market === 'US' ? stock.englishName : stock.name} 주식 when:14d`;
+  const query = `(${newsNames(stock).map(name => `"${name}"`).join(' OR ')}) 주가 when:14d`;
   return `https://news.google.com/rss/search?q=${encodeURIComponent(query)}&hl=ko&gl=KR&ceid=KR:ko`;
 }
 async function fetchNews(stock: Stock) {
   const parsed = new XMLParser({ ignoreAttributes: false }).parse(await (await request(newsUrl(stock))).text());
   if (!parsed.rss?.channel) throw new Error('Invalid news feed');
-  return normalizeNews(parsed.rss.channel.item);
+  return normalizeNews(parsed.rss.channel.item, stock);
 }
 
-export async function collectStock(stock: Stock, fallback?: MarketItem): Promise<MarketItem> {
-  const quoteRequest = request(quoteUrl(stock)).then(async r => normalizeQuote(await r.json(), stock));
-  const barsRequest = request(historyUrl(stock, new Date())).then(r => r.json());
-  // Without a validated quote there is nothing to prove the history against, so it is rejected too.
-  const historyRequest = Promise.all([barsRequest, quoteRequest]).then(([bars, quote]) => normalizeHistory(bars, quote, OBSERVATION_START));
-  const [quote, history, news] = await Promise.allSettled([quoteRequest, historyRequest, fetchNews(stock)]);
+export async function collectStock(stock: Stock, fallback?: MarketItem, now = new Date()): Promise<MarketItem> {
+  const prices = fetchPrices(stock, now);
+  const [quote, history, news] = await Promise.allSettled([prices.quote, prices.history, fetchNews(stock)]);
   return {
     id: stock.id,
     quote: quote.status === 'fulfilled' ? quote.value : fallback?.quote || null,

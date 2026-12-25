@@ -1,7 +1,11 @@
+/** One thing to check. `due` is the last scheduled day in Korea (YYYY-MM-DD), only when a source gave a date. */
+export type WatchItem = { text: string; due?: string };
 export type Stock = {
   id: string; rank: number; symbol: string; providerCode: string; name: string; englishName: string;
   market: 'US' | 'KR'; sector: string; riskLevel: '높음' | '매우 높음';
-  summary: string; thesis: string; risk: string; watch: string; reviewedAt: string;
+  summary: string; thesis: string; risk: string; watch: WatchItem[]; reviewedAt: string;
+  /** Other names headlines use for the company. */
+  aliases?: string[];
   sources: { title: string; url: string; date: string }[];
 };
 export type Quote = {

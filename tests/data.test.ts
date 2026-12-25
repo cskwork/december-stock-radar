@@ -24,9 +24,9 @@ test('Korean prices retain won denomination and explicit trading timestamp', () 
   assert.equal(q.price,277000); assert.equal(q.currency,'KRW'); assert.equal(q.tradedAt,'2026-09-08T07:10:15.000Z');
 });
 test('RSS drops invalid links, duplicates, future/old dates and strips markup',()=>{
-  const good={title:'<b>새 계약</b>',link:'https://example.com/news',pubDate:'Tue, 08 Sep 2026 10:00:00 GMT',source:{'#text':'공식 발표'}};
-  const rows=normalizeNews([good,good,{...good,title:'위험',link:'javascript:alert(1)'},{...good,title:'미래',pubDate:'2027-01-01'},{...good,title:'과거',pubDate:'2025-01-01'}],now);
-  assert.equal(rows.length,1); assert.equal(rows[0].title,'새 계약');assert.equal(rows[0].publisher,'공식 발표');
+  const good={title:'<b>코어위브 새 계약</b> - 공식 발표',link:'https://example.com/news',pubDate:'Tue, 08 Sep 2026 10:00:00 GMT',source:{'#text':'공식 발표'}};
+  const rows=normalizeNews([good,good,{...good,title:'코어위브 위험',link:'javascript:alert(1)'},{...good,title:'코어위브 미래',pubDate:'2027-01-01'},{...good,title:'코어위브 과거',pubDate:'2025-01-01'}],stocks[0],now);
+  assert.equal(rows.length,1); assert.equal(rows[0].title,'코어위브 새 계약');assert.equal(rows[0].publisher,'공식 발표');
 });
 test('failed providers preserve original timestamps and mark both components failed',async()=>{
   const original=globalThis.fetch;
@@ -47,5 +47,5 @@ test('fixed ten-stock universe, source dates and rank integrity survive daily ed
   assert.equal(stocks.length,10); assert.equal(new Set(stocks.map(s=>s.id)).size,10);
   assert.deepEqual(stocks.map(s=>s.rank).sort((a,b)=>a-b),[1,2,3,4,5,6,7,8,9,10]);
   assert.deepEqual(stocks.map(s=>s.symbol).sort(),['CRWV','NBIS','196170','000660','MU','AMD','ASTS','042700','RKLB','NVDA'].sort());
-  for(const s of stocks){assert.ok(s.thesis&&s.risk&&s.watch);assert.ok(s.sources.length);for(const source of s.sources){assert.ok(source.url.startsWith('https://'));assert.ok(Date.parse(source.date)<=Date.parse(s.reviewedAt));}}
+  for(const s of stocks){assert.ok(s.thesis&&s.risk&&s.watch.length);for(const w of s.watch){assert.ok(w.text);assert.ok(w.due===undefined||(/^\d{4}-\d{2}-\d{2}$/.test(w.due)&&Number.isFinite(Date.parse(w.due))));}assert.ok(s.sources.length);for(const source of s.sources){assert.ok(source.url.startsWith('https://'));assert.ok(Date.parse(source.date)<=Date.parse(s.reviewedAt));}}
 });

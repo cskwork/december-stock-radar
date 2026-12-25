@@ -50,7 +50,7 @@ export default function StockLedger({ stocks, counts, items, records, now, selec
       <div className="filters" role="group" aria-label="시장 필터">{FILTERS.map(([value, label]) => <button key={value} aria-pressed={market === value} className={market === value ? 'active' : ''} onClick={() => onFilter(value)}>{label}<span>{counts[value]}</span></button>)}</div>
       <label className="sort"><ListFilter size={14} aria-hidden="true"/><span className="sr-only">종목 정렬</span><select value={sort} onChange={e => onSort(e.target.value as LedgerSort)}>{SORTS.map(([value, label]) => <option key={value} value={value}>{label}</option>)}</select><ChevronDown size={13} aria-hidden="true"/></label>
     </div>
-    <div className="column-labels" aria-hidden="true"><span>순위</span><span>종목 / 관심 분야</span><span className="period-label">관찰 시작 대비</span><span className="price-label">최근 주가 / 전일 대비</span></div>
+    <div className="column-labels" aria-hidden="true"><span>순위</span><span>종목 / 관심 분야</span><span className="period-label">시작 대비</span><span className="price-label">최근 주가 / 전일 대비</span></div>
     <ul className="stock-list" ref={listRef} onKeyDown={onListKey}>{stocks.map(s => {
       const item = items.get(s.id); const quote = item?.quote; const record = records.get(s.id);
       const delayed = quoteDelayed(item, now);

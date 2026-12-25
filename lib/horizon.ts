@@ -37,8 +37,3 @@ export function neighborId(ids: string[], current: string, key: string): string 
   if (key === 'ArrowUp') return ids[Math.max(0, index < 0 ? 0 : index - 1)];
   return null;
 }
-
-/** A requested ?stock= id is honored only when it names one of the ten tracked stocks. */
-export function resolveStockId(requested: unknown, ids: string[]): string {
-  return typeof requested === 'string' && ids.includes(requested) ? requested : ids[0];
-}

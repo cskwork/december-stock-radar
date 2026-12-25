@@ -16,6 +16,12 @@ export function formatPrice(price: number, currency: Quote['currency']): string 
   const amount = price.toLocaleString('ko-KR', { minimumFractionDigits: digits, maximumFractionDigits: digits });
   return currency === 'USD' ? `$${amount}` : `${amount}원`;
 }
+/** Which price a quote is. A Korean stock keeps trading after its regular close, so its close is named exactly. */
+export function quoteBasis(quote: Quote): string {
+  if (quote.marketStatus === 'OPEN') return '장중 수집값';
+  if (quote.marketStatus !== 'CLOSE') return '최근 제공값';
+  return quote.currency === 'KRW' ? '정규장 종가(시간외 거래 제외)' : '장 마감 기준';
+}
 /** A price move as a Korean predicate: "29.5% 내렸습니다". */
 export function describeMove(value: number): string {
   const size = Math.abs(value).toFixed(1);
