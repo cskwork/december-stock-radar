@@ -1,26 +1,22 @@
 import { Change } from '@/components/quote-text';
 import { formatDay, formatPercent } from '@/lib/format';
-import { groupByTheme } from '@/lib/ledger';
+import { groupByTheme, periodStanding, type StockChange } from '@/lib/ledger';
 import { niceTicks, percentChange, type PeriodRecord } from '@/lib/period';
 import type { Stock } from '@/lib/types';
 
 type Records = Map<string, PeriodRecord | null>;
-type Props = { stocks: Stock[]; records: Records; selected: string; ended: boolean; onOpen: (id: string) => void };
+type Props = { stocks: Stock[]; records: Records; changes: Map<string, StockChange>; selected: string; ended: boolean; onOpen: (id: string) => void };
 
 const lowPercent = (r: PeriodRecord) => percentChange(r.start.close, r.low.close);
 const highPercent = (r: PeriodRecord) => percentChange(r.start.close, r.high.close);
 
-function countMoves(stocks: Stock[], records: Records) {
-  const changes = stocks.map(s => records.get(s.id)?.changePercent).filter(c => c !== undefined);
-  return { up: changes.filter(c => c > 0).length, down: changes.filter(c => c < 0).length, unknown: stocks.length - changes.length };
-}
-function groupSummary(stocks: Stock[], records: Records) {
-  const { up, down, unknown } = countMoves(stocks, records);
+function groupSummary(stocks: Stock[], changes: Map<string, StockChange>) {
+  const { up, down, unknown } = periodStanding(stocks, changes);
   return `오름 ${up} · 내림 ${down}${unknown ? ` · 기록 없음 ${unknown}` : ''}`;
 }
 
 /** Every stock on one percentage scale: closing low to high as a bar, the latest close as a dot. */
-export default function PeriodComparison({ stocks, records, selected, ended, onOpen }: Props) {
+export default function PeriodComparison({ stocks, records, changes, selected, ended, onOpen }: Props) {
   const known = [...records.values()].filter(r => r !== null);
   if (!known.length) return null;
   const ticks = niceTicks(Math.min(...known.map(lowPercent)), Math.max(...known.map(highPercent)), 5);
@@ -29,7 +25,7 @@ export default function PeriodComparison({ stocks, records, selected, ended, onO
   const x = (percent: number) => `${4 + ((percent - min) / range) * 92}%`;
   const groups = groupByTheme(stocks);
   const largest = groups.reduce((a, b) => b.stocks.length > a.stocks.length ? b : a);
-  const moves = countMoves(stocks, records);
+  const moves = periodStanding(stocks, changes);
   // Markets close on different days, and a failed collection can leave one stock behind.
   const lastDays = known.map(r => r.latest.date).sort();
   const [firstLast, latest] = [lastDays[0], lastDays[lastDays.length - 1]];
@@ -51,21 +47,21 @@ export default function PeriodComparison({ stocks, records, selected, ended, onO
     </button></li>;
   }
 
-  return <section className="comparison" aria-labelledby="comparison-title">
+  return <section id="comparison" className="comparison" aria-labelledby="comparison-title">
     <div className="comparison-intro">
-      <div><h2 id="comparison-title">같은 위험에 함께 움직였을까요?</h2>
-      <p>{stocks.length}종목 중 {largest.stocks.length}종목이 {largest.name} 업황에 연결돼 있습니다. {until}로 보면 오른 종목은 {moves.up}개, 내린 종목은 {moves.down}개입니다.{moves.unknown > 0 && ` 기록을 확인하지 못한 종목은 ${moves.unknown}개입니다.`}</p></div>
+      <div><h2 id="comparison-title">10종목을 한 그림에서 비교합니다</h2>
+      <p>{stocks.length}종목 중 {largest.stocks.length}종목이 {largest.name} 업황에 연결돼 있어 같은 위험에 함께 움직일 수 있습니다. {until}로 보면 오른 종목은 {moves.up}개, 내린 종목은 {moves.down}개입니다.{moves.unknown > 0 && ` 기록을 확인하지 못한 종목은 ${moves.unknown}개입니다.`}</p></div>
       <div><ul className="comparison-keys">
         <li><svg width="28" height="12" aria-hidden="true"><line className="range-bar" x1="0" x2="28" y1="6" y2="6"/></svg>기간 중 최저~최고 종가</li>
         <li><svg width="12" height="12" aria-hidden="true"><circle className="range-dot up" cx="6" cy="6" r="5"/></svg>최근 종가(오름)</li>
         <li><svg width="12" height="12" aria-hidden="true"><circle className="range-dot down" cx="6" cy="6" r="5"/></svg>최근 종가(내림)</li>
       </ul>
-      <p className="period-note">각 종목의 현지 통화 종가로 계산했습니다. 환율·세금·배당은 반영하지 않습니다.</p></div>
+      <p className="period-note">Npay 증권에서 수집한 현지 통화 종가로 계산했습니다. 한국 종목은 정규장 종가입니다. 환율·세금·배당은 반영하지 않습니다.</p></div>
     </div>
     <div className="comparison-chart">
       <div className="comparison-axis" aria-hidden="true"><span>관찰 시작 대비</span><svg width="100%" height="20">{ticks.map(tick => <text key={tick} x={x(tick)} y="14" textAnchor="middle">{tick > 0 ? `+${tick}` : tick}%</text>)}</svg></div>
       {groups.map(group => <div key={group.name} className="comparison-group">
-        <h3>{group.name}<small>{groupSummary(group.stocks, records)}</small></h3>
+        <h3>{group.name}<small>{groupSummary(group.stocks, changes)}</small></h3>
         <ul>{group.stocks.map(row)}</ul>
       </div>)}
     </div>

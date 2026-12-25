@@ -18,6 +18,17 @@ export function arrangeStocks(stocks: Stock[], market: MarketFilter, sort: Ledge
   });
 }
 
+export type Standing = { up: number; down: number; unknown: number; best: { name: string; change: number } | null; worst: { name: string; change: number } | null };
+/** Where a group of stocks stands since the watch began. */
+export function periodStanding(stocks: Stock[], changes: Map<string, StockChange>): Standing {
+  const known = stocks.flatMap(s => { const change = changes.get(s.id)?.period; return change == null ? [] : [{ name: s.name, change }]; });
+  const ordered = [...known].sort((a, b) => b.change - a.change);
+  return {
+    up: known.filter(k => k.change > 0).length, down: known.filter(k => k.change < 0).length, unknown: stocks.length - known.length,
+    best: ordered[0] ?? null, worst: ordered.at(-1) ?? null,
+  };
+}
+
 const THEMES = [
   { name: 'AI·반도체', sectors: ['AI 클라우드', 'AI 메모리', 'AI 반도체', '반도체 장비'] },
   { name: '바이오', sectors: ['바이오 플랫폼'] },

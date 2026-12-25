@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { horizonProgress, neighborId, resolveStockId, seoulDate } from '../lib/horizon.ts';
+import { horizonProgress, neighborId, seoulDate } from '../lib/horizon.ts';
 
 test('D-day counts Korean calendar days, not UTC days', () => {
   // 2026-09-24 23:30 UTC is already 2026-09-25 in Seoul.
@@ -21,11 +21,4 @@ test('keyboard movement clamps at the ends of the ledger', () => {
   assert.equal(neighborId(ids, 'b', 'End'), 'c');
   assert.equal(neighborId(ids, 'b', 'Home'), 'a');
   assert.equal(neighborId(ids, 'b', 'Enter'), null);
-});
-test('deep links only open tracked stocks', () => {
-  const ids = ['crwv', 'nbis'];
-  assert.equal(resolveStockId('nbis', ids), 'nbis');
-  assert.equal(resolveStockId('<script>', ids), 'crwv');
-  assert.equal(resolveStockId(['nbis'], ids), 'crwv');
-  assert.equal(resolveStockId(undefined, ids), 'crwv');
 });

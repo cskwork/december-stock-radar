@@ -1,375 +1,375 @@
 {
-  "collectedAt": "2026-12-23T11:15:27.582Z",
+  "collectedAt": "2026-12-25T06:16:13.209Z",
   "items": [
     {
       "id": "crwv",
       "quote": {
-        "price": 52.27,
-        "changePercent": -4.72,
+        "price": 57.05,
+        "changePercent": 2.35,
         "currency": "USD",
-        "tradedAt": "2026-12-22T21:00:00.000Z",
-        "collectedAt": "2026-12-23T11:15:25.445Z",
+        "tradedAt": "2026-12-24T21:00:00.000Z",
+        "collectedAt": "2026-12-25T06:16:10.297Z",
         "marketStatus": "CLOSE",
         "sourceUrl": "https://m.stock.naver.com/worldstock/stock/CRWV.O/total"
       },
       "news": [
         {
-          "title": "Nvidia, 2026년 148건의 투자 유치 라운드에 최소 700억 달러 투자 - Unite.AI",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTUEwRlVJc2hvWWJkYTVmejZqdTJxYktOVlM0SHdwZW1paGxyMXhRbEZhMTFwbHF2TWNEVERSUTExTXY0UkFvY0tTNU44Qk1uUW1Gb2p2d1pnbzZFSUJMTkVUY011Mk1jMlRtNHR3TUtfMTR0WS1KUTh1NWU5YjVxVGl0WHdHZndFOUNTWVRrYw?oc=5",
-          "publisher": "Unite.AI",
-          "publishedAt": "2026-12-23T10:10:03.000Z"
+          "title": "CoreWeave 주가, 오늘 상승하는 이유는?",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VWlY2QUM0X1VGbmpxRFFtUmRwcnlXMnVtUXBJMDFocDUySl9hYzdBWm95OXBhTGtNY3BRY2FpbXdFVS03ODZraGFNQXVxdzhNeV8yOHJMSTFJRk1RbDdKdFpYNEZwcXZlNWh0ajlDTHVtSkJTWWFz?oc=5",
+          "publisher": "Investing.com 한국어",
+          "publishedAt": "2026-12-24T17:08:00.000Z"
         },
         {
-          "title": "Samsung Sees AI’s KV Cache Alone Outgrowing Today’s Memory Supply by 2030. That’s Great News for Micron - TIKR.com",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYzJxR1NTNkRfVzlNZDNkVFlvX1ZWY1FCamR1aU41NUJlUVdncVZkN3d6NnNXa003ckF0cmk2b1c1Zi1qZVZucXZOdmw5WFpZX0VjNFU5V2M3aUg0M3d4RzhzdGliQTlJYl9wTG5yMUVGSkNxR3BpTHpjcVA4V2JkZXhhLTVob3I4d0YySXdsclVMRzNfSzdfN1o2VThaZFNzR1pvT0tGWmdiUEhMLVJ1Wml3SWNXOHcxMXVOQVFzeE80MHN6RFZV?oc=5",
-          "publisher": "TIKR.com",
-          "publishedAt": "2026-12-23T10:08:47.000Z"
+          "title": "CoreWeave 주가, 오늘 6.7% 반등한 이유는?",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12azEzRmR0Znc2VVMyR1N2NlIxeHNYVFRRaTVIVXo1R1FGS2RWZWJIVG95MFdKajJIdDhrWjBrU3B3Y1pFU0oxQzBPUmpiSGZDNUM3Z05iOEVmeGJJS2d4S2Z2WDB2NVZQVjJjZHdFV1ZVbEhacE9V?oc=5",
+          "publisher": "Investing.com 한국어",
+          "publishedAt": "2026-12-23T20:24:00.000Z"
         },
         {
-          "title": "CoreWeave Is the Real Winner of Broadcom’s OpenAI Backstop, Not Oracle - TIKR.com",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE53N2lBMWJYZXR3SWlKZVlqT1ZZQ2lyTEU0c0xWQm4wWWoxZFA1elprQ3hLTTBPams3SWlZekVSUGVYZHZYY2VRVDBQVXpmUG81RGF2OXprUkVMWU1UZzhJQXpBZUotbno2QlhuVHprdlNCY05BSjBYRQ?oc=5",
-          "publisher": "TIKR.com",
-          "publishedAt": "2026-12-23T04:13:21.000Z"
+          "title": "CoreWeave 주가, 오늘 왜 하락하나?",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01RDByWUZqOHlIYVI5R1RwYzVINE5GZnQ4TzRDS3E1MHFhNUM4dGYtOC1KQ0FLaE5abWE3SVBGaGhtRlRnLW1MS0lINjBjY0daZXFfM3Y0bFU1bFpOR0hCdzJ1a2pxeDlaa1A3a1RET0ZxTExMVUFZ?oc=5",
+          "publisher": "Investing.com 한국어",
+          "publishedAt": "2026-12-22T17:04:00.000Z"
         }
       ],
-      "history": [ { "date": "2026-09-08", "close": 99.83 }, { "date": "2026-09-09", "close": 94.94 }, { "date": "2026-09-10", "close": 89.12 }, { "date": "2026-09-11", "close": 88.99 }, { "date": "2026-09-14", "close": 82.98 }, { "date": "2026-09-15", "close": 80.92 }, { "date": "2026-09-16", "close": 83.35 }, { "date": "2026-09-17", "close": 79.88 }, { "date": "2026-09-18", "close": 81.36 }, { "date": "2026-09-21", "close": 85.43 }, { "date": "2026-09-22", "close": 86.76 }, { "date": "2026-09-23", "close": 86.9 }, { "date": "2026-09-24", "close": 90.13 }, { "date": "2026-09-25", "close": 87.59 }, { "date": "2026-09-28", "close": 85.07 }, { "date": "2026-09-29", "close": 85.93 }, { "date": "2026-09-30", "close": 87.12 }, { "date": "2026-10-01", "close": 88.57 }, { "date": "2026-10-02", "close": 89.62 }, { "date": "2026-10-05", "close": 87.39 }, { "date": "2026-10-06", "close": 91.72 }, { "date": "2026-10-07", "close": 88.45 }, { "date": "2026-10-08", "close": 81.58 }, { "date": "2026-10-09", "close": 82.08 }, { "date": "2026-10-12", "close": 80.26 }, { "date": "2026-10-13", "close": 77.81 }, { "date": "2026-10-14", "close": 65.78 }, { "date": "2026-10-15", "close": 69.69 }, { "date": "2026-10-16", "close": 61.39 }, { "date": "2026-10-19", "close": 61.12 }, { "date": "2026-10-20", "close": 62.13 }, { "date": "2026-10-21", "close": 61.82 }, { "date": "2026-10-22", "close": 55.6 }, { "date": "2026-10-23", "close": 54.235 }, { "date": "2026-10-26", "close": 55.19 }, { "date": "2026-10-27", "close": 59.57 }, { "date": "2026-10-28", "close": 63.93 }, { "date": "2026-10-29", "close": 60.74 }, { "date": "2026-10-30", "close": 54.87 }, { "date": "2026-11-02", "close": 50.15 }, { "date": "2026-11-03", "close": 53.74 }, { "date": "2026-11-04", "close": 48.42 }, { "date": "2026-11-05", "close": 43.66 }, { "date": "2026-11-06", "close": 46.4 }, { "date": "2026-11-09", "close": 48.98 }, { "date": "2026-11-10", "close": 48.73 }, { "date": "2026-11-11", "close": 60.77 }, { "date": "2026-11-12", "close": 56.6 }, { "date": "2026-11-13", "close": 53.13 }, { "date": "2026-11-16", "close": 49.88 }, { "date": "2026-11-17", "close": 49.89 }, { "date": "2026-11-18", "close": 47.83 }, { "date": "2026-11-19", "close": 44.91 }, { "date": "2026-11-20", "close": 39.51 }, { "date": "2026-11-23", "close": 48.33 }, { "date": "2026-11-24", "close": 42.605 }, { "date": "2026-11-25", "close": 42.57 }, { "date": "2026-11-27", "close": 44.15 }, { "date": "2026-11-30", "close": 47.96 }, { "date": "2026-12-01", "close": 51.03 }, { "date": "2026-12-02", "close": 52.11 }, { "date": "2026-12-03", "close": 54.62 }, { "date": "2026-12-04", "close": 47.94 }, { "date": "2026-12-07", "close": 45.23 }, { "date": "2026-12-08", "close": 44.87 }, { "date": "2026-12-09", "close": 46.94 }, { "date": "2026-12-10", "close": 43.93 }, { "date": "2026-12-11", "close": 40.75 }, { "date": "2026-12-14", "close": 39.55 }, { "date": "2026-12-15", "close": 41.24 }, { "date": "2026-12-16", "close": 47.16 }, { "date": "2026-12-17", "close": 51.61 }, { "date": "2026-12-18", "close": 55.51 }, { "date": "2026-12-21", "close": 54.86 }, { "date": "2026-12-22", "close": 52.27 } ],
+      "history": [ { "date": "2026-09-08", "close": 99.83 }, { "date": "2026-09-09", "close": 94.94 }, { "date": "2026-09-10", "close": 89.12 }, { "date": "2026-09-11", "close": 88.99 }, { "date": "2026-09-14", "close": 82.98 }, { "date": "2026-09-15", "close": 80.92 }, { "date": "2026-09-16", "close": 83.35 }, { "date": "2026-09-17", "close": 79.88 }, { "date": "2026-09-18", "close": 81.36 }, { "date": "2026-09-21", "close": 85.43 }, { "date": "2026-09-22", "close": 86.76 }, { "date": "2026-09-23", "close": 86.9 }, { "date": "2026-09-24", "close": 90.13 }, { "date": "2026-09-25", "close": 87.59 }, { "date": "2026-09-28", "close": 85.07 }, { "date": "2026-09-29", "close": 85.93 }, { "date": "2026-09-30", "close": 87.12 }, { "date": "2026-10-01", "close": 88.57 }, { "date": "2026-10-02", "close": 89.62 }, { "date": "2026-10-05", "close": 87.39 }, { "date": "2026-10-06", "close": 91.72 }, { "date": "2026-10-07", "close": 88.45 }, { "date": "2026-10-08", "close": 81.58 }, { "date": "2026-10-09", "close": 82.08 }, { "date": "2026-10-12", "close": 80.26 }, { "date": "2026-10-13", "close": 77.81 }, { "date": "2026-10-14", "close": 65.78 }, { "date": "2026-10-15", "close": 69.69 }, { "date": "2026-10-16", "close": 61.39 }, { "date": "2026-10-19", "close": 61.12 }, { "date": "2026-10-20", "close": 62.13 }, { "date": "2026-10-21", "close": 61.82 }, { "date": "2026-10-22", "close": 55.6 }, { "date": "2026-10-23", "close": 54.235 }, { "date": "2026-10-26", "close": 55.19 }, { "date": "2026-10-27", "close": 59.57 }, { "date": "2026-10-28", "close": 63.93 }, { "date": "2026-10-29", "close": 60.74 }, { "date": "2026-10-30", "close": 54.87 }, { "date": "2026-11-02", "close": 50.15 }, { "date": "2026-11-03", "close": 53.74 }, { "date": "2026-11-04", "close": 48.42 }, { "date": "2026-11-05", "close": 43.66 }, { "date": "2026-11-06", "close": 46.4 }, { "date": "2026-11-09", "close": 48.98 }, { "date": "2026-11-10", "close": 48.73 }, { "date": "2026-11-11", "close": 60.77 }, { "date": "2026-11-12", "close": 56.6 }, { "date": "2026-11-13", "close": 53.13 }, { "date": "2026-11-16", "close": 49.88 }, { "date": "2026-11-17", "close": 49.89 }, { "date": "2026-11-18", "close": 47.83 }, { "date": "2026-11-19", "close": 44.91 }, { "date": "2026-11-20", "close": 39.51 }, { "date": "2026-11-23", "close": 48.33 }, { "date": "2026-11-24", "close": 42.605 }, { "date": "2026-11-25", "close": 42.57 }, { "date": "2026-11-27", "close": 44.15 }, { "date": "2026-11-30", "close": 47.96 }, { "date": "2026-12-01", "close": 51.03 }, { "date": "2026-12-02", "close": 52.11 }, { "date": "2026-12-03", "close": 54.62 }, { "date": "2026-12-04", "close": 47.94 }, { "date": "2026-12-07", "close": 45.23 }, { "date": "2026-12-08", "close": 44.87 }, { "date": "2026-12-09", "close": 46.94 }, { "date": "2026-12-10", "close": 43.93 }, { "date": "2026-12-11", "close": 40.75 }, { "date": "2026-12-14", "close": 39.55 }, { "date": "2026-12-15", "close": 41.24 }, { "date": "2026-12-16", "close": 47.16 }, { "date": "2026-12-17", "close": 51.61 }, { "date": "2026-12-18", "close": 55.51 }, { "date": "2026-12-21", "close": 54.86 }, { "date": "2026-12-22", "close": 52.27 }, { "date": "2026-12-23", "close": 55.74 }, { "date": "2026-12-24", "close": 57.05 } ],
       "quoteError": false,
       "newsError": false,
       "historyError": false,
-      "newsCollectedAt": "2026-12-23T11:15:25.952Z"
+      "newsCollectedAt": "2026-12-25T06:16:11.474Z"
     },
     {
       "id": "nbis",
       "quote": {
-        "price": 93.03,
-        "changePercent": -6.38,
+        "price": 95.17,
+        "changePercent": -0.15,
         "currency": "USD",
-        "tradedAt": "2026-12-22T21:00:00.000Z",
-        "collectedAt": "2026-12-23T11:15:25.457Z",
+        "tradedAt": "2026-12-24T21:00:00.000Z",
+        "collectedAt": "2026-12-25T06:16:10.360Z",
         "marketStatus": "CLOSE",
         "sourceUrl": "https://m.stock.naver.com/worldstock/stock/NBIS.O/total"
       },
       "news": [
         {
-          "title": "Nebius Sinks 7% as Chip Export Curbs Overshadow $778 Million Israel Deal: “Critical Milestone” - TIKR.com",
+          "title": "Nebius Sinks 7% as Chip Export Curbs Overshadow $778 Million Israel Deal: “Critical Milestone”",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLTdJelZfMDRYbm0yaElKQmU1WWFHd21uMkQ4ekdmV2NCT2g2bjg5VlZMcFlkNUYzekFnTVByVGR3NnA2NjYyaEpndUVtVlZ0Y3NzOXFTWFNTbWUxV1QzLUZneVhaQW9DbE04Q2FuaE9NckZWMnlMVHYtU2ZRYjhxSUx4Y3hhbkd3ZG9tM1IxaHBLcmtKZEJyQkVwZGRjb3lHOU1JMndNYl91OFZ4QklhU3l3ZjMtRXpwYnc?oc=5",
           "publisher": "TIKR.com",
           "publishedAt": "2026-12-22T18:19:36.000Z"
         },
         {
-          "title": "Nebius Soars 16% in a Week Despite Two Downgrades. Cantor Warns AI Stocks “Will No Longer Trade as One” - TIKR.com",
+          "title": "Nebius Soars 16% in a Week Despite Two Downgrades. Cantor Warns AI Stocks “Will No Longer Trade as One”",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02Z1JsWnQyd3h5eHZnT3R4VmRZWWR0a0FQZ2JTTU16NjF4U3VBdXhpRWRpMFRJeVRwNnpSYzhqaDNDMFlXTUc0dDUyOVBTelIxLTdET2IwNzFvSEowbDc2dEFEMXJrUWlCOHJkZzJTNUl0bURtQWx3Wg?oc=5",
           "publisher": "TIKR.com",
           "publishedAt": "2026-12-22T14:22:12.000Z"
         },
         {
-          "title": "자금 조달 위험 경고 이후 네비우스(NBIS) 주식이 저평가된 기회일 수 있다 - Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM2htaV9CeWNoZDBpZE45SkwtRndObDlHTG9vbk1WVERLZFIzcXpXZHFqYjBDcUlFdW1DMFc1ZU9PQUNKU21xRWpvSXJIblNhVDF0TmpaTXp2R1lIc2N5aVAwUHgwaWw2cGswZnM0X0lwaTZ1WWtuWmNRVkd3T2FxR2RXTmI3T1N1WDZnRDJ0eHowQjFu0gGaAUFVX3lxTE5KemQ3TjBWZDc5WHFzZU1YWGZBRzM1aldIY0lEckZpMTBjZi14aTdOYjJac1NxZ1lJR2dpdC1GS2pTT092NmoxblN1OWVPZGZ3aXMxR09BaDN5Z1N3WTllNkplbm01WXlQRklYYktiY2NhcFQzMUdNbmU2TjZxQ1JOV1hVQ0N2NkVuRjV1c0RTZFRKSVlxcGpRc0E?oc=5",
-          "publisher": "Simply Wall St",
-          "publishedAt": "2026-12-22T14:11:28.000Z"
+          "title": "네비우스, 월요일 주가 6% 하락한 이유는?",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNZURFamhpcDl4Z2ZrdEctRzFlcmJJWmFPYlFMSDEybndUWldrWFN6QWZBeUxGUDVUNDBzYnI3S2FPdXIwWEd5aXB3T0psQnctM3UtejJSeVFHTWQ2X1owSXRRamJkMjVYckFmaHlyd1JDYXJMQ1NXdlB5YnRtM1dKbG9oTkdCTU5wZHlBR29QQmtJX0c1eXA3MnBScmt6SVQyalpnSXRRYlBJTVZhTnQzbTBuazV0VGpuYU4zMnpTLU9oZko1N0x2WUxUbjlvbkVSYkR1RjNLa0tkMndQOWVpMnRSTkowbXdjallRdGdrWGhmWUg5NmJJMzU3OGZIdWhmMGprQWY1SlFXRlBja0o3cQ?oc=5",
+          "publisher": "Benzinga",
+          "publishedAt": "2026-12-22T03:28:24.000Z"
         }
       ],
-      "history": [ { "date": "2026-09-08", "close": 243.88 }, { "date": "2026-09-09", "close": 240.35 }, { "date": "2026-09-10", "close": 228.11 }, { "date": "2026-09-11", "close": 224.55 }, { "date": "2026-09-14", "close": 212.19 }, { "date": "2026-09-15", "close": 207.37 }, { "date": "2026-09-16", "close": 209.37 }, { "date": "2026-09-17", "close": 217.99 }, { "date": "2026-09-18", "close": 223.54 }, { "date": "2026-09-21", "close": 232.8 }, { "date": "2026-09-22", "close": 236.12 }, { "date": "2026-09-23", "close": 226.61 }, { "date": "2026-09-24", "close": 243.48 }, { "date": "2026-09-25", "close": 237.33 }, { "date": "2026-09-28", "close": 231.88 }, { "date": "2026-09-29", "close": 237.355 }, { "date": "2026-09-30", "close": 235.88 }, { "date": "2026-10-01", "close": 232.28 }, { "date": "2026-10-02", "close": 242.81 }, { "date": "2026-10-05", "close": 232.57 }, { "date": "2026-10-06", "close": 249.87 }, { "date": "2026-10-07", "close": 237.15 }, { "date": "2026-10-08", "close": 219.71 }, { "date": "2026-10-09", "close": 221.07 }, { "date": "2026-10-12", "close": 210.06 }, { "date": "2026-10-13", "close": 206.86 }, { "date": "2026-10-14", "close": 186.01 }, { "date": "2026-10-15", "close": 188.41 }, { "date": "2026-10-16", "close": 165.47 }, { "date": "2026-10-19", "close": 170.24 }, { "date": "2026-10-20", "close": 171.45 }, { "date": "2026-10-21", "close": 171.57 }, { "date": "2026-10-22", "close": 159.17 }, { "date": "2026-10-23", "close": 158.74 }, { "date": "2026-10-26", "close": 153.27 }, { "date": "2026-10-27", "close": 170.47 }, { "date": "2026-10-28", "close": 182.34 }, { "date": "2026-10-29", "close": 171.99 }, { "date": "2026-10-30", "close": 154.14 }, { "date": "2026-11-02", "close": 141.39 }, { "date": "2026-11-03", "close": 151.64 }, { "date": "2026-11-04", "close": 141.52 }, { "date": "2026-11-05", "close": 120.37 }, { "date": "2026-11-06", "close": 129.49 }, { "date": "2026-11-09", "close": 141.45 }, { "date": "2026-11-10", "close": 134 }, { "date": "2026-11-11", "close": 154.69 }, { "date": "2026-11-12", "close": 128.64 }, { "date": "2026-11-13", "close": 115.88 }, { "date": "2026-11-16", "close": 107.13 }, { "date": "2026-11-17", "close": 106.035 }, { "date": "2026-11-18", "close": 106.96 }, { "date": "2026-11-19", "close": 96.92 }, { "date": "2026-11-20", "close": 81.31 }, { "date": "2026-11-23", "close": 97.8 }, { "date": "2026-11-24", "close": 87.31 }, { "date": "2026-11-25", "close": 84.99 }, { "date": "2026-11-27", "close": 89.46 }, { "date": "2026-11-30", "close": 95.33 }, { "date": "2026-12-01", "close": 103.64 }, { "date": "2026-12-02", "close": 102.32 }, { "date": "2026-12-03", "close": 114.85 }, { "date": "2026-12-04", "close": 101.65 }, { "date": "2026-12-07", "close": 93.71 }, { "date": "2026-12-08", "close": 92.535 }, { "date": "2026-12-09", "close": 100.11 }, { "date": "2026-12-10", "close": 90.23 }, { "date": "2026-12-11", "close": 84.29 }, { "date": "2026-12-14", "close": 84.4 }, { "date": "2026-12-15", "close": 85.57 }, { "date": "2026-12-16", "close": 93.4 }, { "date": "2026-12-17", "close": 102.34 }, { "date": "2026-12-18", "close": 106.17 }, { "date": "2026-12-21", "close": 99.37 }, { "date": "2026-12-22", "close": 93.03 } ],
+      "history": [ { "date": "2026-09-08", "close": 243.88 }, { "date": "2026-09-09", "close": 240.35 }, { "date": "2026-09-10", "close": 228.11 }, { "date": "2026-09-11", "close": 224.55 }, { "date": "2026-09-14", "close": 212.19 }, { "date": "2026-09-15", "close": 207.37 }, { "date": "2026-09-16", "close": 209.37 }, { "date": "2026-09-17", "close": 217.99 }, { "date": "2026-09-18", "close": 223.54 }, { "date": "2026-09-21", "close": 232.8 }, { "date": "2026-09-22", "close": 236.12 }, { "date": "2026-09-23", "close": 226.61 }, { "date": "2026-09-24", "close": 243.48 }, { "date": "2026-09-25", "close": 237.33 }, { "date": "2026-09-28", "close": 231.88 }, { "date": "2026-09-29", "close": 237.355 }, { "date": "2026-09-30", "close": 235.88 }, { "date": "2026-10-01", "close": 232.28 }, { "date": "2026-10-02", "close": 242.81 }, { "date": "2026-10-05", "close": 232.57 }, { "date": "2026-10-06", "close": 249.87 }, { "date": "2026-10-07", "close": 237.15 }, { "date": "2026-10-08", "close": 219.71 }, { "date": "2026-10-09", "close": 221.07 }, { "date": "2026-10-12", "close": 210.06 }, { "date": "2026-10-13", "close": 206.86 }, { "date": "2026-10-14", "close": 186.01 }, { "date": "2026-10-15", "close": 188.41 }, { "date": "2026-10-16", "close": 165.47 }, { "date": "2026-10-19", "close": 170.24 }, { "date": "2026-10-20", "close": 171.45 }, { "date": "2026-10-21", "close": 171.57 }, { "date": "2026-10-22", "close": 159.17 }, { "date": "2026-10-23", "close": 158.74 }, { "date": "2026-10-26", "close": 153.27 }, { "date": "2026-10-27", "close": 170.47 }, { "date": "2026-10-28", "close": 182.34 }, { "date": "2026-10-29", "close": 171.99 }, { "date": "2026-10-30", "close": 154.14 }, { "date": "2026-11-02", "close": 141.39 }, { "date": "2026-11-03", "close": 151.64 }, { "date": "2026-11-04", "close": 141.52 }, { "date": "2026-11-05", "close": 120.37 }, { "date": "2026-11-06", "close": 129.49 }, { "date": "2026-11-09", "close": 141.45 }, { "date": "2026-11-10", "close": 134 }, { "date": "2026-11-11", "close": 154.69 }, { "date": "2026-11-12", "close": 128.64 }, { "date": "2026-11-13", "close": 115.88 }, { "date": "2026-11-16", "close": 107.13 }, { "date": "2026-11-17", "close": 106.035 }, { "date": "2026-11-18", "close": 106.96 }, { "date": "2026-11-19", "close": 96.92 }, { "date": "2026-11-20", "close": 81.31 }, { "date": "2026-11-23", "close": 97.8 }, { "date": "2026-11-24", "close": 87.31 }, { "date": "2026-11-25", "close": 84.99 }, { "date": "2026-11-27", "close": 89.46 }, { "date": "2026-11-30", "close": 95.33 }, { "date": "2026-12-01", "close": 103.64 }, { "date": "2026-12-02", "close": 102.32 }, { "date": "2026-12-03", "close": 114.85 }, { "date": "2026-12-04", "close": 101.65 }, { "date": "2026-12-07", "close": 93.71 }, { "date": "2026-12-08", "close": 92.535 }, { "date": "2026-12-09", "close": 100.11 }, { "date": "2026-12-10", "close": 90.23 }, { "date": "2026-12-11", "close": 84.29 }, { "date": "2026-12-14", "close": 84.4 }, { "date": "2026-12-15", "close": 85.57 }, { "date": "2026-12-16", "close": 93.4 }, { "date": "2026-12-17", "close": 102.34 }, { "date": "2026-12-18", "close": 106.17 }, { "date": "2026-12-21", "close": 99.37 }, { "date": "2026-12-22", "close": 93.03 }, { "date": "2026-12-23", "close": 95.31 }, { "date": "2026-12-24", "close": 95.17 } ],
       "quoteError": false,
       "newsError": false,
       "historyError": false,
-      "newsCollectedAt": "2026-12-23T11:15:25.792Z"
+      "newsCollectedAt": "2026-12-25T06:16:10.972Z"
     },
     {
       "id": "alteogen",
       "quote": {
-        "price": 181400,
-        "changePercent": 0.5,
+        "price": 176300,
+        "changePercent": -2.22,
         "currency": "KRW",
-        "tradedAt": "2026-12-23T10:59:59.000Z",
-        "collectedAt": "2026-12-23T11:15:25.443Z",
+        "tradedAt": "2026-12-24T06:30:00.000Z",
+        "collectedAt": "2026-12-25T06:16:10.364Z",
         "marketStatus": "CLOSE",
-        "sourceUrl": "https://m.stock.naver.com/domestic/stock/196170/total"
+        "sourceUrl": "https://m.stock.naver.com/domestic/stock/196170/price"
       },
       "news": [
         {
-          "title": "코스피, 美반도체 충격에도 0.97% 올라...외국인, 14거래일 만에 ‘사자’ - 딜라이트닷넷",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTNlY4SGQ0Z2VhOEVwajhqZ0tBMFc5UWlTdE5uTkxHYWhpNGNvS1lsRU01TWtRbVQyRGhHc3FoZlROMjR0R3d4Q1Bubk9nOEpTd0pWMTZJbEN5NEhqaXpKWUZRMWNyT25od09OcXBn?oc=5",
-          "publisher": "딜라이트닷넷",
-          "publishedAt": "2026-12-23T08:17:34.000Z"
+          "title": "SK바이오팜·알테오젠 2%대 하락…제약·바이오주 대체로 밀려",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MampsdV9UUWpHVWJfYng1VmJxOXJPWlJfSng4V2tFVzZGNl9fU1JreHVUNmRCb2doXzJXREhBZEVlYjZNNEFwOUctSWJMcW9nR1M5d2FCbmx1NEFjOXp0Q3R6aGZ6M0l2?oc=5",
+          "publisher": "CBC뉴스",
+          "publishedAt": "2026-12-25T04:10:00.000Z"
         },
         {
-          "title": "아이온큐, 345만주 재매각 등록…잠재적 매도 물량 주목 - 더페어",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MazBBaWxIanNoS19kc0NvTzlWdVRNUElUMlNUTXNHRDh0Sk1nY3NjZXFnSGJuS1pBZmFsbUdscHFZcGIzVER5eklWZWRHNnRxczhBTGM3T09aazdqQmJoYV9fNjlQZVJfaU9KSjdqZFPSAXRBVV95cUxNcUxqLS1zMkYwal9DaE50VGFRTzk2cFlHSUhFVXFBX0xHb09QTUxCeC1ZUjRVRVVpNFRWZXRYTTVLNGRTZXVBQldLdVJMTk5TWV9yelZodVE5bVVORTA2SWJmNHlRZUhUeHR6ZXZKX3ZzQmJfVg?oc=5",
-          "publisher": "더페어",
-          "publishedAt": "2026-12-23T01:44:46.000Z"
+          "title": "아리바이오·알테오젠·한미가 떠받친 K바이오…기술수출 83% 집중",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jaXBSc2p3dVdKT24zTlBZdFlZc0lFRk5JbXRBYVpaVzB5X2FpbWNNZkRYSVdaTUstWXpaOElOdXNjUFhWcE1QTFByV3g5OVc3cy1DejJ0RWlBTnk2d2RhQ2U2dHF6b09nMWt0Yw?oc=5",
+          "publisher": "메디컬투데이",
+          "publishedAt": "2026-12-24T11:48:19.000Z"
         },
         {
-          "title": "13일 연속 팔던 외인 \"K주식 줍줍\" 돌변...코스피 2% 반등 - 머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pbjVFRkZQYTFncnlKaHRBcXRfUmUwTjhaOW9sT19haDRrNWg5ekdJWE8yRmZmNmYza0I1bkt4TGhHRlVWdnlrLV9VOGdYLUsySnkyMkdaV3V6aFhsMG9OVjgtMTRRczZz0gFuQVVfeXFMUHZic3dKN0lzU3NsWk9QQnF0YzBzcFhSTUd2NlVKaWVnUEJfcWFrcnJoeHJpdENkWUpzc1ppY0pYR2ZfblNmMkFaQTdMcDlJdXVxLVJRR0NOdUl1OVgzU0pONUFGeHhhWjdMMHpPRUE?oc=5",
-          "publisher": "머니투데이",
-          "publishedAt": "2026-12-23T00:42:31.000Z"
+          "title": "[주간 코스닥 외국인] 레인보우로보틱스부터 알테오젠까지…선택은 성장주",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90ZEdMa3RsVDBwTkpFZ041akN0Z21RV2RpYVFSWlFnT3hkZU84aFZKYWtvMkxPSzdfUWRPTVZ0WFRwN3B2X2Z5V0d2RjRRSVNkV0dXZmhYeHZDVVFRYUFoZWZaa0lTUjFwdGRHNkp0dHVpMDA?oc=5",
+          "publisher": "핀포인트뉴스",
+          "publishedAt": "2026-12-24T09:50:11.000Z"
         }
       ],
-      "history": [ { "date": "2026-09-08", "close": 277000 }, { "date": "2026-09-09", "close": 279500 }, { "date": "2026-09-10", "close": 277000 }, { "date": "2026-09-11", "close": 268000 }, { "date": "2026-09-14", "close": 258000 }, { "date": "2026-09-15", "close": 261500 }, { "date": "2026-09-16", "close": 256500 }, { "date": "2026-09-17", "close": 254500 }, { "date": "2026-09-18", "close": 254000 }, { "date": "2026-09-21", "close": 256000 }, { "date": "2026-09-22", "close": 249500 }, { "date": "2026-09-23", "close": 251500 }, { "date": "2026-09-28", "close": 251000 }, { "date": "2026-09-29", "close": 254500 }, { "date": "2026-09-30", "close": 255500 }, { "date": "2026-10-01", "close": 264500 }, { "date": "2026-10-02", "close": 259500 }, { "date": "2026-10-06", "close": 264000 }, { "date": "2026-10-07", "close": 254500 }, { "date": "2026-10-08", "close": 240500 }, { "date": "2026-10-12", "close": 228500 }, { "date": "2026-10-13", "close": 223000 }, { "date": "2026-10-14", "close": 222500 }, { "date": "2026-10-15", "close": 208000 }, { "date": "2026-10-16", "close": 234000 }, { "date": "2026-10-19", "close": 239500 }, { "date": "2026-10-20", "close": 228000 }, { "date": "2026-10-21", "close": 239000 }, { "date": "2026-10-22", "close": 230000 }, { "date": "2026-10-23", "close": 222000 }, { "date": "2026-10-26", "close": 218000 }, { "date": "2026-10-27", "close": 219000 }, { "date": "2026-10-28", "close": 223500 }, { "date": "2026-10-29", "close": 224000 }, { "date": "2026-10-30", "close": 209000 }, { "date": "2026-11-02", "close": 213500 }, { "date": "2026-11-03", "close": 215500 }, { "date": "2026-11-04", "close": 205000 }, { "date": "2026-11-05", "close": 211500 }, { "date": "2026-11-06", "close": 201000 }, { "date": "2026-11-09", "close": 166900 }, { "date": "2026-11-10", "close": 174900 }, { "date": "2026-11-11", "close": 183600 }, { "date": "2026-11-12", "close": 175600 }, { "date": "2026-11-13", "close": 177200 }, { "date": "2026-11-16", "close": 171300 }, { "date": "2026-11-17", "close": 172800 }, { "date": "2026-11-18", "close": 171800 }, { "date": "2026-11-19", "close": 173300 }, { "date": "2026-11-20", "close": 173600 }, { "date": "2026-11-23", "close": 169000 }, { "date": "2026-11-24", "close": 158200 }, { "date": "2026-11-25", "close": 166200 }, { "date": "2026-11-26", "close": 171400 }, { "date": "2026-11-27", "close": 188100 }, { "date": "2026-11-30", "close": 193900 }, { "date": "2026-12-01", "close": 192100 }, { "date": "2026-12-02", "close": 188300 }, { "date": "2026-12-03", "close": 192600 }, { "date": "2026-12-04", "close": 183100 }, { "date": "2026-12-07", "close": 180100 }, { "date": "2026-12-08", "close": 182700 }, { "date": "2026-12-09", "close": 179100 }, { "date": "2026-12-10", "close": 180200 }, { "date": "2026-12-11", "close": 170300 }, { "date": "2026-12-14", "close": 183600 }, { "date": "2026-12-15", "close": 178700 }, { "date": "2026-12-16", "close": 176900 }, { "date": "2026-12-17", "close": 177800 }, { "date": "2026-12-18", "close": 183900 }, { "date": "2026-12-21", "close": 183200 }, { "date": "2026-12-22", "close": 180100 }, { "date": "2026-12-23", "close": 181400 } ],
+      "history": [ { "date": "2026-09-08", "close": 277000 }, { "date": "2026-09-09", "close": 279500 }, { "date": "2026-09-10", "close": 277000 }, { "date": "2026-09-11", "close": 268000 }, { "date": "2026-09-14", "close": 260000 }, { "date": "2026-09-15", "close": 260000 }, { "date": "2026-09-16", "close": 255500 }, { "date": "2026-09-17", "close": 254000 }, { "date": "2026-09-18", "close": 253500 }, { "date": "2026-09-21", "close": 255000 }, { "date": "2026-09-22", "close": 249500 }, { "date": "2026-09-23", "close": 250000 }, { "date": "2026-09-28", "close": 252500 }, { "date": "2026-09-29", "close": 253500 }, { "date": "2026-09-30", "close": 254500 }, { "date": "2026-10-01", "close": 265000 }, { "date": "2026-10-02", "close": 259500 }, { "date": "2026-10-06", "close": 260000 }, { "date": "2026-10-07", "close": 257000 }, { "date": "2026-10-08", "close": 241000 }, { "date": "2026-10-12", "close": 231500 }, { "date": "2026-10-13", "close": 224500 }, { "date": "2026-10-14", "close": 224500 }, { "date": "2026-10-15", "close": 213500 }, { "date": "2026-10-16", "close": 234000 }, { "date": "2026-10-19", "close": 239000 }, { "date": "2026-10-20", "close": 231000 }, { "date": "2026-10-21", "close": 240000 }, { "date": "2026-10-22", "close": 231000 }, { "date": "2026-10-23", "close": 224500 }, { "date": "2026-10-26", "close": 218500 }, { "date": "2026-10-27", "close": 218500 }, { "date": "2026-10-28", "close": 223000 }, { "date": "2026-10-29", "close": 220000 }, { "date": "2026-10-30", "close": 211500 }, { "date": "2026-11-02", "close": 213000 }, { "date": "2026-11-03", "close": 213500 }, { "date": "2026-11-04", "close": 204000 }, { "date": "2026-11-05", "close": 211500 }, { "date": "2026-11-06", "close": 200500 }, { "date": "2026-11-09", "close": 168400 }, { "date": "2026-11-10", "close": 176300 }, { "date": "2026-11-11", "close": 183500 }, { "date": "2026-11-12", "close": 177400 }, { "date": "2026-11-13", "close": 176200 }, { "date": "2026-11-16", "close": 171700 }, { "date": "2026-11-17", "close": 173000 }, { "date": "2026-11-18", "close": 170900 }, { "date": "2026-11-19", "close": 172700 }, { "date": "2026-11-20", "close": 174400 }, { "date": "2026-11-23", "close": 168500 }, { "date": "2026-11-24", "close": 159700 }, { "date": "2026-11-25", "close": 169600 }, { "date": "2026-11-26", "close": 170300 }, { "date": "2026-11-27", "close": 186300 }, { "date": "2026-11-30", "close": 193800 }, { "date": "2026-12-01", "close": 190800 }, { "date": "2026-12-02", "close": 189800 }, { "date": "2026-12-03", "close": 193600 }, { "date": "2026-12-04", "close": 183000 }, { "date": "2026-12-07", "close": 180600 }, { "date": "2026-12-08", "close": 183500 }, { "date": "2026-12-09", "close": 180000 }, { "date": "2026-12-10", "close": 180100 }, { "date": "2026-12-11", "close": 168700 }, { "date": "2026-12-14", "close": 182900 }, { "date": "2026-12-15", "close": 179300 }, { "date": "2026-12-16", "close": 177000 }, { "date": "2026-12-17", "close": 177800 }, { "date": "2026-12-18", "close": 182400 }, { "date": "2026-12-21", "close": 182300 }, { "date": "2026-12-22", "close": 180500 }, { "date": "2026-12-23", "close": 180300 }, { "date": "2026-12-24", "close": 176300 } ],
       "quoteError": false,
       "newsError": false,
       "historyError": false,
-      "newsCollectedAt": "2026-12-23T11:15:25.965Z"
+      "newsCollectedAt": "2026-12-25T06:16:11.497Z"
     },
     {
       "id": "hynix",
       "quote": {
-        "price": 1187000,
-        "changePercent": 0.42,
+        "price": 1178000,
+        "changePercent": 0.08,
         "currency": "KRW",
-        "tradedAt": "2026-12-23T11:14:25.000Z",
-        "collectedAt": "2026-12-23T11:15:25.977Z",
+        "tradedAt": "2026-12-24T06:30:00.000Z",
+        "collectedAt": "2026-12-25T06:16:11.497Z",
         "marketStatus": "CLOSE",
-        "sourceUrl": "https://m.stock.naver.com/domestic/stock/000660/total"
+        "sourceUrl": "https://m.stock.naver.com/domestic/stock/000660/price"
       },
       "news": [
         {
-          "title": "美 반도체 악재에 반등 제한…삼성전자 상승·SK하이닉스 하락 - 산경투데이",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OZ2lxcEEyYXR0RDdvRkpscHNldWRZZHVtZHpqV2dJLXVnc2hMVmRLWFpkQ2xyY096YWFSQ3BybzN3cUlKQU1QRFZWTFlrdU9PN2IwWjFEQWVROEsxaklLbWlIWEtMYk9WYXBodkxVOVbSAXRBVV95cUxNVWRNajFVd3RwSzdpR1BFX3BXSExkV1otM253WE9yb3RfNjdXODlIdjI0TnZaNUM3QXEwQ01qcnJ6NzZtM0hlQkwzQng5djJhNlRiT1lEeF9uUnZCLU1wTEdoRHlweEtwMEhBRzNFSGs0ZmRzcw?oc=5",
-          "publisher": "산경투데이",
-          "publishedAt": "2026-12-23T07:04:15.000Z"
+          "title": "삼성전자·SK하이닉스 주가 2%대 상승…코스피 반등",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwRWtrM0F1NF9UOWloaU0zVnY2QmRvZ2xpMldyQVdwQUpnY2lJYkJackp6RFpnaEJLTkctdGR5YWJsWFBhR3ZHS0M2NA?oc=5",
+          "publisher": "재경일보",
+          "publishedAt": "2026-12-24T11:21:58.000Z"
         },
         {
-          "title": "삼성전자는 28일ㆍSK하이닉스는 내년…‘선배당 후기준일’ 변경에 달라진 배당 공식 - 매일일보",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZQ05Pb3lGVld4dmZ2aFBFS2pOUGtHa0lYSTY0XzRPMXRoRTFEX1M2N0VySzF6Z1VHazFtVDY4T3M1eVEtaFdCbmNsYVlVYmM2UzB0RzFaMElLTGRmaTlrUTJEQno?oc=5",
-          "publisher": "매일일보",
-          "publishedAt": "2026-12-23T06:36:51.000Z"
+          "title": "SK하이닉스 주가, 오늘 왜 하락하나?",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9UT1k2Um1PZjBXUlZHWFNmSnNUU09qRXJxZUkzOVBUNUM5WXB4U0paUnNPa0ttYnk0WmlXeG9FVG5nMWNITWZ5cy1GazltUXdZUFNyZXZsTF9Xcjh2Q2poeEcxbnFGYklJODZJRW1MNjVtWnFCVFhr?oc=5",
+          "publisher": "Investing.com 한국어",
+          "publishedAt": "2026-12-22T05:07:00.000Z"
         },
         {
-          "title": "삼성·SK하이닉스에 몰리는 글로벌 자금…아시아는 월가 새 돈줄 - 뉴시스",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nUFZmcy1qVWpGeTZZZUdqRlMxZkhfVEZ1SFZiU1U0MGg0ZGhvMjFaalM0blY5LWh0OG50aHFDZm82MWs1TTd4NzVuOGlvUnZuSUN0RjYybFR3cENzU0szbW1xeXoyMlQwdnNId1lfUS1NQnFzbEhMctIBeEFVX3lxTE1nUFZmcy1qVWpGeTZZZUdqRlMxZkhfVEZ1SFZiU1U0MGg0ZGhvMjFaalM0blY5LWh0OG50aHFDZm82MWs1TTd4NzVuOGlvUnZuSUN0RjYybFR3cENzU0szbW1xeXoyMlQwdnNId1lfUS1NQnFzbEhMcg?oc=5",
-          "publisher": "뉴시스",
-          "publishedAt": "2026-12-23T06:01:40.000Z"
+          "title": "오늘 SK하이닉스 주가가 하락하는 이유는?",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoRHplZXhRWnZERFFROUhkM0dmYTlwY09XSXBiRTZXR2cycEkzS2ZiWjhWMUJaSGFqVU43NzNqT1pOa3dKeGcwdTdvdThwSkF0OTV0S1dMQkJlUHVmVzRjNnRzLUxwNkxVQmV4b0kzNzZvSHpUdzJj?oc=5",
+          "publisher": "Investing.com 한국어",
+          "publishedAt": "2026-12-21T15:32:00.000Z"
         }
       ],
-      "history": [ { "date": "2026-09-08", "close": 1793000 }, { "date": "2026-09-09", "close": 1856000 }, { "date": "2026-09-10", "close": 1853000 }, { "date": "2026-09-11", "close": 1812000 }, { "date": "2026-09-14", "close": 1683000 }, { "date": "2026-09-15", "close": 1712000 }, { "date": "2026-09-16", "close": 1757000 }, { "date": "2026-09-17", "close": 1766000 }, { "date": "2026-09-18", "close": 1849000 }, { "date": "2026-09-21", "close": 1879000 }, { "date": "2026-09-22", "close": 1841000 }, { "date": "2026-09-23", "close": 1863000 }, { "date": "2026-09-28", "close": 1761000 }, { "date": "2026-09-29", "close": 1790000 }, { "date": "2026-09-30", "close": 1783000 }, { "date": "2026-10-01", "close": 1828000 }, { "date": "2026-10-02", "close": 1842000 }, { "date": "2026-10-06", "close": 1784000 }, { "date": "2026-10-07", "close": 1715000 }, { "date": "2026-10-08", "close": 1686000 }, { "date": "2026-10-12", "close": 1605000 }, { "date": "2026-10-13", "close": 1456000 }, { "date": "2026-10-14", "close": 1425000 }, { "date": "2026-10-15", "close": 1238000 }, { "date": "2026-10-16", "close": 1265000 }, { "date": "2026-10-19", "close": 1304000 }, { "date": "2026-10-20", "close": 1190000 }, { "date": "2026-10-21", "close": 1288000 }, { "date": "2026-10-22", "close": 1234000 }, { "date": "2026-10-23", "close": 1263000 }, { "date": "2026-10-26", "close": 1290000 }, { "date": "2026-10-27", "close": 1374000 }, { "date": "2026-10-28", "close": 1508000 }, { "date": "2026-10-29", "close": 1516000 }, { "date": "2026-10-30", "close": 1391000 }, { "date": "2026-11-02", "close": 1480000 }, { "date": "2026-11-03", "close": 1414000 }, { "date": "2026-11-04", "close": 1420000 }, { "date": "2026-11-05", "close": 1262000 }, { "date": "2026-11-06", "close": 1176000 }, { "date": "2026-11-09", "close": 1115000 }, { "date": "2026-11-10", "close": 1198000 }, { "date": "2026-11-11", "close": 1291000 }, { "date": "2026-11-12", "close": 1241000 }, { "date": "2026-11-13", "close": 1233000 }, { "date": "2026-11-16", "close": 1118000 }, { "date": "2026-11-17", "close": 1100000 }, { "date": "2026-11-18", "close": 1164000 }, { "date": "2026-11-19", "close": 1190000 }, { "date": "2026-11-20", "close": 1100000 }, { "date": "2026-11-23", "close": 1101000 }, { "date": "2026-11-24", "close": 1113000 }, { "date": "2026-11-25", "close": 1014000 }, { "date": "2026-11-26", "close": 1055000 }, { "date": "2026-11-27", "close": 1111000 }, { "date": "2026-11-30", "close": 1249000 }, { "date": "2026-12-01", "close": 1286000 }, { "date": "2026-12-02", "close": 1265000 }, { "date": "2026-12-03", "close": 1332000 }, { "date": "2026-12-04", "close": 1268000 }, { "date": "2026-12-07", "close": 1227000 }, { "date": "2026-12-08", "close": 1261000 }, { "date": "2026-12-09", "close": 1232000 }, { "date": "2026-12-10", "close": 1253000 }, { "date": "2026-12-11", "close": 1194000 }, { "date": "2026-12-14", "close": 1187000 }, { "date": "2026-12-15", "close": 1150000 }, { "date": "2026-12-16", "close": 1179000 }, { "date": "2026-12-17", "close": 1245000 }, { "date": "2026-12-18", "close": 1224000 }, { "date": "2026-12-21", "close": 1247000 }, { "date": "2026-12-22", "close": 1170000 }, { "date": "2026-12-23", "close": 1187000 } ],
+      "history": [ { "date": "2026-09-08", "close": 1793000 }, { "date": "2026-09-09", "close": 1856000 }, { "date": "2026-09-10", "close": 1853000 }, { "date": "2026-09-11", "close": 1812000 }, { "date": "2026-09-14", "close": 1697000 }, { "date": "2026-09-15", "close": 1690000 }, { "date": "2026-09-16", "close": 1759000 }, { "date": "2026-09-17", "close": 1745000 }, { "date": "2026-09-18", "close": 1857000 }, { "date": "2026-09-21", "close": 1868000 }, { "date": "2026-09-22", "close": 1840000 }, { "date": "2026-09-23", "close": 1862000 }, { "date": "2026-09-28", "close": 1768000 }, { "date": "2026-09-29", "close": 1765000 }, { "date": "2026-09-30", "close": 1776000 }, { "date": "2026-10-01", "close": 1833000 }, { "date": "2026-10-02", "close": 1841000 }, { "date": "2026-10-06", "close": 1773000 }, { "date": "2026-10-07", "close": 1723000 }, { "date": "2026-10-08", "close": 1681000 }, { "date": "2026-10-12", "close": 1605000 }, { "date": "2026-10-13", "close": 1443000 }, { "date": "2026-10-14", "close": 1419000 }, { "date": "2026-10-15", "close": 1262000 }, { "date": "2026-10-16", "close": 1272000 }, { "date": "2026-10-19", "close": 1277000 }, { "date": "2026-10-20", "close": 1223000 }, { "date": "2026-10-21", "close": 1294000 }, { "date": "2026-10-22", "close": 1223000 }, { "date": "2026-10-23", "close": 1277000 }, { "date": "2026-10-26", "close": 1275000 }, { "date": "2026-10-27", "close": 1341000 }, { "date": "2026-10-28", "close": 1487000 }, { "date": "2026-10-29", "close": 1526000 }, { "date": "2026-10-30", "close": 1418000 }, { "date": "2026-11-02", "close": 1472000 }, { "date": "2026-11-03", "close": 1398000 }, { "date": "2026-11-04", "close": 1396000 }, { "date": "2026-11-05", "close": 1264000 }, { "date": "2026-11-06", "close": 1132000 }, { "date": "2026-11-09", "close": 1136000 }, { "date": "2026-11-10", "close": 1212000 }, { "date": "2026-11-11", "close": 1277000 }, { "date": "2026-11-12", "close": 1254000 }, { "date": "2026-11-13", "close": 1216000 }, { "date": "2026-11-16", "close": 1120000 }, { "date": "2026-11-17", "close": 1098000 }, { "date": "2026-11-18", "close": 1144000 }, { "date": "2026-11-19", "close": 1183000 }, { "date": "2026-11-20", "close": 1113000 }, { "date": "2026-11-23", "close": 1085000 }, { "date": "2026-11-24", "close": 1158000 }, { "date": "2026-11-25", "close": 1030000 }, { "date": "2026-11-26", "close": 1053000 }, { "date": "2026-11-27", "close": 1110000 }, { "date": "2026-11-30", "close": 1237000 }, { "date": "2026-12-01", "close": 1260000 }, { "date": "2026-12-02", "close": 1291000 }, { "date": "2026-12-03", "close": 1337000 }, { "date": "2026-12-04", "close": 1253000 }, { "date": "2026-12-07", "close": 1234000 }, { "date": "2026-12-08", "close": 1270000 }, { "date": "2026-12-09", "close": 1229000 }, { "date": "2026-12-10", "close": 1268000 }, { "date": "2026-12-11", "close": 1165000 }, { "date": "2026-12-14", "close": 1191000 }, { "date": "2026-12-15", "close": 1155000 }, { "date": "2026-12-16", "close": 1176000 }, { "date": "2026-12-17", "close": 1224000 }, { "date": "2026-12-18", "close": 1225000 }, { "date": "2026-12-21", "close": 1247000 }, { "date": "2026-12-22", "close": 1182000 }, { "date": "2026-12-23", "close": 1177000 }, { "date": "2026-12-24", "close": 1178000 } ],
       "quoteError": false,
       "newsError": false,
       "historyError": false,
-      "newsCollectedAt": "2026-12-23T11:15:26.589Z"
+      "newsCollectedAt": "2026-12-25T06:16:12.054Z"
     },
     {
       "id": "micron",
       "quote": {
-        "price": 773.92,
-        "changePercent": -3.26,
+        "price": 760.19,
+        "changePercent": -1.41,
         "currency": "USD",
-        "tradedAt": "2026-12-22T21:00:00.000Z",
-        "collectedAt": "2026-12-23T11:15:25.978Z",
+        "tradedAt": "2026-12-24T21:00:00.000Z",
+        "collectedAt": "2026-12-25T06:16:11.503Z",
         "marketStatus": "CLOSE",
         "sourceUrl": "https://m.stock.naver.com/worldstock/stock/MU.O/total"
       },
       "news": [
         {
-          "title": "Micron Bought About $19 Billion of Its Own Stock in Seven Trading Days. Is It Buying the Peak? - TIKR.com",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWnZDSWhWSTRPQ2dvNUI2SUZGcWNJcVktSVo0c3VFVzNISVdrYjVJdlVITW1jTlBwdWFwNV9tNmdneWx3RDE0TzlCcFdIVDBKX0pHU2plQ2tudEptWUZoenNHUXVKNHBRVGx4Q20wd25CNXBYYThMR21fc2EwN2hQUE1PX29obGFMUGh0QUNreEdYUHg5bHB6ZG80VlhfbUFIdEpMNGF4Umw4Wm5PNkJ6NXh0ejZFOHVOenpTaw?oc=5",
-          "publisher": "TIKR.com",
-          "publishedAt": "2026-12-22T22:06:02.000Z"
+          "title": "AI 투자에 HBM 수요 급증…마이크론 주가 두드러진 상승",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4weHY3d1JrQ0FNSmlYQ1dFRkZzbEExVWJQa3dSWDh0NnliTUswUjRiUWlwcHNSMVFJZFgwYWhmbUJTSHlZcEhYZE5yNDJXdnExTmhrR0kxVmhsd1Izd2tWZU0zcjhwOXE2Vzl5Zm1zczZnTmVtYUhj?oc=5",
+          "publisher": "AMEET MEDIA",
+          "publishedAt": "2026-12-22T19:27:00.000Z"
         },
         {
-          "title": "마이크론 테크놀로지 주가가 오늘 하락하는 이유는? - Investing.com 한국어",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VcHNFVngtVXEwRERPVnMzQTE1czVvYzVFNmh1cnYwWktPa0V6MU50S0VIZEducmg0SzdHb2hmdlFBelJ6ckZqOThULVBxdG01SDMxTW5lZF9MeHhsMXRrNm9lSmtoaEJnZFVteU05WnRTVzNMUElZ?oc=5",
-          "publisher": "Investing.com 한국어",
-          "publishedAt": "2026-12-22T17:09:00.000Z"
+          "title": "사상 최대 실적에도 마이크론 주가 뚝 떨어진 사연",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqdDM4V1hUUkpHQTlHVEhKU1BFZFNVelFTd3ZVYlh2dW1tZXpyQ3plelotSnFRNl9HcS0wRVlKLW8tWmVUOWdzUjNUZFNGd21sOEt0ZE53R2I?oc=5",
+          "publisher": "네이버페이 머니스토리",
+          "publishedAt": "2026-12-22T03:28:28.000Z"
         },
         {
-          "title": "“You Won’t See Multiple Expansion” for Micron, per Bloomberg Intelligence. Buybacks Will Have to Do the Lifting - TIKR.com",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWnktRThsaUdJYkJ4OUtGeHhEWjFnY2tMeWJ4NUdkVFBfd0xSQVZsb3p6TkhIbGE2MzlQVFgxWDNuRWRZLTlMUFEyZ1ZOeDgtX295Z3VieXlwT09MMmhHc1NTTTRZM2RJaDhlSW91ZXE0MWlnTF96VXMtRmtudW0zUEsxcm8xS2kyNEhUNnI4QzUwaVF1YlZpeGEzZ0ZwbXFtR29FdTJQMktqVmpqeXZpQXNtZU9wU1h6enZ6NGRBTmdhWENHYnB3OFMwS1R1QzJYanc?oc=5",
-          "publisher": "TIKR.com",
-          "publishedAt": "2026-12-22T16:59:52.000Z"
+          "title": "마이크론 주가, 추가 하락과 반등의 기로에 놓여",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZUU54ejA5UmZoM2I0UE5sSGlDbmI0Q2N2RVFvb21qWjFVbmZ2bVhTT3dxWkJCdjY4MUw4RjRXdjZheTZNUnlZdFhWNl9QRlFPUnpWTHZ1dE1vQ0pTZXd4dGk0MERpUFZyVTkwVGJ5ZEo?oc=5",
+          "publisher": "연합인포맥스",
+          "publishedAt": "2026-12-21T01:34:58.000Z"
         }
       ],
-      "history": [ { "date": "2026-09-08", "close": 1000.26 }, { "date": "2026-09-09", "close": 1027.77 }, { "date": "2026-09-10", "close": 977.41 }, { "date": "2026-09-11", "close": 975.26 }, { "date": "2026-09-14", "close": 924.03 }, { "date": "2026-09-15", "close": 927.6 }, { "date": "2026-09-16", "close": 926.55 }, { "date": "2026-09-17", "close": 977.5 }, { "date": "2026-09-18", "close": 1015.8 }, { "date": "2026-09-21", "close": 1043.96 }, { "date": "2026-09-22", "close": 1096.16 }, { "date": "2026-09-23", "close": 1071.88 }, { "date": "2026-09-24", "close": 1080.53 }, { "date": "2026-09-25", "close": 1082.28 }, { "date": "2026-09-28", "close": 1053.98 }, { "date": "2026-09-29", "close": 1065.08 }, { "date": "2026-09-30", "close": 1065.11 }, { "date": "2026-10-01", "close": 1097.39 }, { "date": "2026-10-02", "close": 1074.89 }, { "date": "2026-10-05", "close": 1063.96 }, { "date": "2026-10-06", "close": 1045.56 }, { "date": "2026-10-07", "close": 1088 }, { "date": "2026-10-08", "close": 1035.84 }, { "date": "2026-10-09", "close": 1029 }, { "date": "2026-10-12", "close": 989.04 }, { "date": "2026-10-13", "close": 953.19 }, { "date": "2026-10-14", "close": 914.13 }, { "date": "2026-10-15", "close": 931.24 }, { "date": "2026-10-16", "close": 878.84 }, { "date": "2026-10-19", "close": 904.9 }, { "date": "2026-10-20", "close": 896.07 }, { "date": "2026-10-21", "close": 913.67 }, { "date": "2026-10-22", "close": 856.49 }, { "date": "2026-10-23", "close": 877.55 }, { "date": "2026-10-26", "close": 903.7 }, { "date": "2026-10-27", "close": 928.76 }, { "date": "2026-10-28", "close": 983.23 }, { "date": "2026-10-29", "close": 934.27 }, { "date": "2026-10-30", "close": 884.74 }, { "date": "2026-11-02", "close": 833.59 }, { "date": "2026-11-03", "close": 855.1 }, { "date": "2026-11-04", "close": 795.23 }, { "date": "2026-11-05", "close": 656.39 }, { "date": "2026-11-06", "close": 690 }, { "date": "2026-11-09", "close": 733.15 }, { "date": "2026-11-10", "close": 725.11 }, { "date": "2026-11-11", "close": 811.3 }, { "date": "2026-11-12", "close": 798.44 }, { "date": "2026-11-13", "close": 778.31 }, { "date": "2026-11-16", "close": 719.02 }, { "date": "2026-11-17", "close": 712.42 }, { "date": "2026-11-18", "close": 705.27 }, { "date": "2026-11-19", "close": 690.44 }, { "date": "2026-11-20", "close": 594.51 }, { "date": "2026-11-23", "close": 707.7 }, { "date": "2026-11-24", "close": 629.79 }, { "date": "2026-11-25", "close": 601.25 }, { "date": "2026-11-27", "close": 646.95 }, { "date": "2026-11-30", "close": 690.46 }, { "date": "2026-12-01", "close": 731.58 }, { "date": "2026-12-02", "close": 719.51 }, { "date": "2026-12-03", "close": 761.1 }, { "date": "2026-12-04", "close": 727.08 }, { "date": "2026-12-07", "close": 678.12 }, { "date": "2026-12-08", "close": 665.15 }, { "date": "2026-12-09", "close": 739.08 }, { "date": "2026-12-10", "close": 709.77 }, { "date": "2026-12-11", "close": 756.75 }, { "date": "2026-12-14", "close": 739.65 }, { "date": "2026-12-15", "close": 743.26 }, { "date": "2026-12-16", "close": 801.79 }, { "date": "2026-12-17", "close": 859.81 }, { "date": "2026-12-18", "close": 806.37 }, { "date": "2026-12-21", "close": 800 }, { "date": "2026-12-22", "close": 773.915 } ],
+      "history": [ { "date": "2026-09-08", "close": 1000.26 }, { "date": "2026-09-09", "close": 1027.77 }, { "date": "2026-09-10", "close": 977.41 }, { "date": "2026-09-11", "close": 975.26 }, { "date": "2026-09-14", "close": 924.03 }, { "date": "2026-09-15", "close": 927.6 }, { "date": "2026-09-16", "close": 926.55 }, { "date": "2026-09-17", "close": 977.5 }, { "date": "2026-09-18", "close": 1015.8 }, { "date": "2026-09-21", "close": 1043.96 }, { "date": "2026-09-22", "close": 1096.16 }, { "date": "2026-09-23", "close": 1071.88 }, { "date": "2026-09-24", "close": 1080.53 }, { "date": "2026-09-25", "close": 1082.28 }, { "date": "2026-09-28", "close": 1053.98 }, { "date": "2026-09-29", "close": 1065.08 }, { "date": "2026-09-30", "close": 1065.11 }, { "date": "2026-10-01", "close": 1097.39 }, { "date": "2026-10-02", "close": 1074.89 }, { "date": "2026-10-05", "close": 1063.96 }, { "date": "2026-10-06", "close": 1045.56 }, { "date": "2026-10-07", "close": 1088 }, { "date": "2026-10-08", "close": 1035.84 }, { "date": "2026-10-09", "close": 1029 }, { "date": "2026-10-12", "close": 989.04 }, { "date": "2026-10-13", "close": 953.19 }, { "date": "2026-10-14", "close": 914.13 }, { "date": "2026-10-15", "close": 931.24 }, { "date": "2026-10-16", "close": 878.84 }, { "date": "2026-10-19", "close": 904.9 }, { "date": "2026-10-20", "close": 896.07 }, { "date": "2026-10-21", "close": 913.67 }, { "date": "2026-10-22", "close": 856.49 }, { "date": "2026-10-23", "close": 877.55 }, { "date": "2026-10-26", "close": 903.7 }, { "date": "2026-10-27", "close": 928.76 }, { "date": "2026-10-28", "close": 983.23 }, { "date": "2026-10-29", "close": 934.27 }, { "date": "2026-10-30", "close": 884.74 }, { "date": "2026-11-02", "close": 833.59 }, { "date": "2026-11-03", "close": 855.1 }, { "date": "2026-11-04", "close": 795.23 }, { "date": "2026-11-05", "close": 656.39 }, { "date": "2026-11-06", "close": 690 }, { "date": "2026-11-09", "close": 733.15 }, { "date": "2026-11-10", "close": 725.11 }, { "date": "2026-11-11", "close": 811.3 }, { "date": "2026-11-12", "close": 798.44 }, { "date": "2026-11-13", "close": 778.31 }, { "date": "2026-11-16", "close": 719.02 }, { "date": "2026-11-17", "close": 712.42 }, { "date": "2026-11-18", "close": 705.27 }, { "date": "2026-11-19", "close": 690.44 }, { "date": "2026-11-20", "close": 594.51 }, { "date": "2026-11-23", "close": 707.7 }, { "date": "2026-11-24", "close": 629.79 }, { "date": "2026-11-25", "close": 601.25 }, { "date": "2026-11-27", "close": 646.95 }, { "date": "2026-11-30", "close": 690.46 }, { "date": "2026-12-01", "close": 731.58 }, { "date": "2026-12-02", "close": 719.51 }, { "date": "2026-12-03", "close": 761.1 }, { "date": "2026-12-04", "close": 727.08 }, { "date": "2026-12-07", "close": 678.12 }, { "date": "2026-12-08", "close": 665.15 }, { "date": "2026-12-09", "close": 739.08 }, { "date": "2026-12-10", "close": 709.77 }, { "date": "2026-12-11", "close": 756.75 }, { "date": "2026-12-14", "close": 739.65 }, { "date": "2026-12-15", "close": 743.26 }, { "date": "2026-12-16", "close": 801.79 }, { "date": "2026-12-17", "close": 859.81 }, { "date": "2026-12-18", "close": 806.37 }, { "date": "2026-12-21", "close": 800 }, { "date": "2026-12-22", "close": 773.915 }, { "date": "2026-12-23", "close": 771.03 }, { "date": "2026-12-24", "close": 760.19 } ],
       "quoteError": false,
       "newsError": false,
       "historyError": false,
-      "newsCollectedAt": "2026-12-23T11:15:26.528Z"
+      "newsCollectedAt": "2026-12-25T06:16:12.028Z"
     },
     {
       "id": "amd",
       "quote": {
-        "price": 475.64,
-        "changePercent": -5.8,
+        "price": 481.1,
+        "changePercent": -1.34,
         "currency": "USD",
-        "tradedAt": "2026-12-22T21:00:00.000Z",
-        "collectedAt": "2026-12-23T11:15:25.986Z",
+        "tradedAt": "2026-12-24T21:00:00.000Z",
+        "collectedAt": "2026-12-25T06:16:11.504Z",
         "marketStatus": "CLOSE",
         "sourceUrl": "https://m.stock.naver.com/worldstock/stock/AMD.O/total"
       },
       "news": [
         {
-          "title": "AMD Slides Again as Congress Passes Chip Export Curbs. Mizuho Still Sees 30% Upside - TIKR.com",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdkp1NDlHV2d3b2FwdWhpQ0ozVlBzNlRCUWFjWUIxZTBTenZGUlNwdUg0bXZveElPTW5jY2dTYlJBSWxjZ0ZGSTgyYmJ2R2huVXVQa0FtVGJyMEFSaUpGTDBvV3ZuUzItdDdRWHlsOHZVaDhMU1hJUC1qOVFrQWp5RUtXb1NNMENNZy1IcW9QVnpHQWZlb1FDd0hQQzh5TW83S28yekRHRkFpLTFyUmF2Yg?oc=5",
-          "publisher": "TIKR.com",
-          "publishedAt": "2026-12-23T10:59:03.000Z"
+          "title": "Advanced Micro Devices 주가 반등하며 480달러선 안착",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE13U1lwb0pqUzJPZl9Qb1ViYm5qVnFkbUFsMTBmNkJ6VFZxS2NLRHlCNVRzRDRIRGQ2R2FnRnY5eVctQnFOMnFFOE9pSQ?oc=5",
+          "publisher": "재경일보",
+          "publishedAt": "2026-12-23T21:34:00.000Z"
         },
         {
-          "title": "AMD Sinks 8% as Chip Export Bill Clears House 331-0: “Most Sweeping Export Control Legislation in History” - TIKR.com",
+          "title": "AMD Slides Again as Congress Passes Chip Export Curbs. Mizuho Still Sees 30% Upside",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQUZlby13elJxX3RQUnpPTUN6ZDd1YjNiSHdoU3lNbk9JUEJnTDV6a29lTVY0bTdBRmh0bjA1bFc4QnVhemc3WDBCZ1VUY0RIU0owRlAwNEZtTi1vbzJsSjBJLVhtVjRYb1E1Snd1VjQ2ZHBTSEMwWWVmWjk1U055dFM5NkpDTzlHbDRGdHJaMDhvRXZ2QVE5UHpENG9nWjZuUktXTS1SRVAxYmE5N3o4?oc=5",
+          "publisher": "TIKR.com",
+          "publishedAt": "2026-12-23T15:45:00.000Z"
+        },
+        {
+          "title": "AMD Sinks 8% as Chip Export Bill Clears House 331-0: “Most Sweeping Export Control Legislation in History”",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNURQQzE1LWtabzdQWFVwRlZDWWZIOGhYMzRUbkZkOUx0cENocTNyWnJQVklzdGRpNHh5UFZBUlM0dXNPVVJaVk5fV0Y4OWpiWjlVM2VTQjJBZ3R4bjlVODY1T1FrWTczN0FPUXQwdTlXVE1RS0swTjdmU0ZVMUJwUGs3djFtUGJYQy1PVGF2OHREM2NFSmNrLWtwLUYzTVpBX0J2LTlGa0o3WTF0cl9WMmhnaWdiVEhDMkNVUnc2TkdGWWVZZDZKZTN0Yw?oc=5",
           "publisher": "TIKR.com",
           "publishedAt": "2026-12-22T18:19:36.000Z"
-        },
-        {
-          "title": "매도세가 주도권을 잡으며 최근 고점에서 급반전한 뒤 AMD 주가 7% 넘게 하락 - Traders Union",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaWR3SnkzZ2FaRW1WTUZYcWZaTVVuMk1BeVlqbDhNNWpKVWpKZjc5VHZQNklVbzh0amtLSzNRSXp2SmlOYVYxVTNIX2hsY2o4a1JMTjl0QUpfZmtlc3N0WnMzSTZ3N2lsVTYyYkctWDB5WGpmZ2x5WGpVUFlHUkZ1MUw1YVlCdVdmM2c?oc=5",
-          "publisher": "Traders Union",
-          "publishedAt": "2026-12-22T17:37:50.000Z"
         }
       ],
-      "history": [ { "date": "2026-09-08", "close": 505.74 }, { "date": "2026-09-09", "close": 521.095 }, { "date": "2026-09-10", "close": 503.6 }, { "date": "2026-09-11", "close": 516.13 }, { "date": "2026-09-14", "close": 493.41 }, { "date": "2026-09-15", "close": 504.2 }, { "date": "2026-09-16", "close": 512.5 }, { "date": "2026-09-17", "close": 545.09 }, { "date": "2026-09-18", "close": 559.82 }, { "date": "2026-09-21", "close": 615.52 }, { "date": "2026-09-22", "close": 623.77 }, { "date": "2026-09-23", "close": 614.61 }, { "date": "2026-09-24", "close": 629.26 }, { "date": "2026-09-25", "close": 630.63 }, { "date": "2026-09-28", "close": 607.87 }, { "date": "2026-09-29", "close": 607.57 }, { "date": "2026-09-30", "close": 611.76 }, { "date": "2026-10-01", "close": 615.73 }, { "date": "2026-10-02", "close": 633.91 }, { "date": "2026-10-05", "close": 631.75 }, { "date": "2026-10-06", "close": 649.42 }, { "date": "2026-10-07", "close": 645.86 }, { "date": "2026-10-08", "close": 620.68 }, { "date": "2026-10-09", "close": 608.1 }, { "date": "2026-10-12", "close": 594.24 }, { "date": "2026-10-13", "close": 605.53 }, { "date": "2026-10-14", "close": 570.82 }, { "date": "2026-10-15", "close": 562.23 }, { "date": "2026-10-16", "close": 528.75 }, { "date": "2026-10-19", "close": 538.05 }, { "date": "2026-10-20", "close": 534.74 }, { "date": "2026-10-21", "close": 552.72 }, { "date": "2026-10-22", "close": 507.93 }, { "date": "2026-10-23", "close": 516.79 }, { "date": "2026-10-26", "close": 531.28 }, { "date": "2026-10-27", "close": 560.26 }, { "date": "2026-10-28", "close": 578.44 }, { "date": "2026-10-29", "close": 566.42 }, { "date": "2026-10-30", "close": 504.8 }, { "date": "2026-11-02", "close": 466.84 }, { "date": "2026-11-03", "close": 483.9 }, { "date": "2026-11-04", "close": 488.78 }, { "date": "2026-11-05", "close": 404.4 }, { "date": "2026-11-06", "close": 449.04 }, { "date": "2026-11-09", "close": 508.58 }, { "date": "2026-11-10", "close": 515.21 }, { "date": "2026-11-11", "close": 552.9 }, { "date": "2026-11-12", "close": 585.3 }, { "date": "2026-11-13", "close": 534.06 }, { "date": "2026-11-16", "close": 504.28 }, { "date": "2026-11-17", "close": 503.41 }, { "date": "2026-11-18", "close": 530.14 }, { "date": "2026-11-19", "close": 489.19 }, { "date": "2026-11-20", "close": 424.39 }, { "date": "2026-11-23", "close": 453.46 }, { "date": "2026-11-24", "close": 413.27 }, { "date": "2026-11-25", "close": 406.03 }, { "date": "2026-11-27", "close": 424.54 }, { "date": "2026-11-30", "close": 427.78 }, { "date": "2026-12-01", "close": 463.7 }, { "date": "2026-12-02", "close": 457.75 }, { "date": "2026-12-03", "close": 490.43 }, { "date": "2026-12-04", "close": 451.14 }, { "date": "2026-12-07", "close": 428.69 }, { "date": "2026-12-08", "close": 418.96 }, { "date": "2026-12-09", "close": 437.85 }, { "date": "2026-12-10", "close": 407.45 }, { "date": "2026-12-11", "close": 420.28 }, { "date": "2026-12-14", "close": 408.5 }, { "date": "2026-12-15", "close": 415.79 }, { "date": "2026-12-16", "close": 454.45 }, { "date": "2026-12-17", "close": 507.18 }, { "date": "2026-12-18", "close": 512.84 }, { "date": "2026-12-21", "close": 504.94 }, { "date": "2026-12-22", "close": 475.64 } ],
+      "history": [ { "date": "2026-09-08", "close": 505.74 }, { "date": "2026-09-09", "close": 521.095 }, { "date": "2026-09-10", "close": 503.6 }, { "date": "2026-09-11", "close": 516.13 }, { "date": "2026-09-14", "close": 493.41 }, { "date": "2026-09-15", "close": 504.2 }, { "date": "2026-09-16", "close": 512.5 }, { "date": "2026-09-17", "close": 545.09 }, { "date": "2026-09-18", "close": 559.82 }, { "date": "2026-09-21", "close": 615.52 }, { "date": "2026-09-22", "close": 623.77 }, { "date": "2026-09-23", "close": 614.61 }, { "date": "2026-09-24", "close": 629.26 }, { "date": "2026-09-25", "close": 630.63 }, { "date": "2026-09-28", "close": 607.87 }, { "date": "2026-09-29", "close": 607.57 }, { "date": "2026-09-30", "close": 611.76 }, { "date": "2026-10-01", "close": 615.73 }, { "date": "2026-10-02", "close": 633.91 }, { "date": "2026-10-05", "close": 631.75 }, { "date": "2026-10-06", "close": 649.42 }, { "date": "2026-10-07", "close": 645.86 }, { "date": "2026-10-08", "close": 620.68 }, { "date": "2026-10-09", "close": 608.1 }, { "date": "2026-10-12", "close": 594.24 }, { "date": "2026-10-13", "close": 605.53 }, { "date": "2026-10-14", "close": 570.82 }, { "date": "2026-10-15", "close": 562.23 }, { "date": "2026-10-16", "close": 528.75 }, { "date": "2026-10-19", "close": 538.05 }, { "date": "2026-10-20", "close": 534.74 }, { "date": "2026-10-21", "close": 552.72 }, { "date": "2026-10-22", "close": 507.93 }, { "date": "2026-10-23", "close": 516.79 }, { "date": "2026-10-26", "close": 531.28 }, { "date": "2026-10-27", "close": 560.26 }, { "date": "2026-10-28", "close": 578.44 }, { "date": "2026-10-29", "close": 566.42 }, { "date": "2026-10-30", "close": 504.8 }, { "date": "2026-11-02", "close": 466.84 }, { "date": "2026-11-03", "close": 483.9 }, { "date": "2026-11-04", "close": 488.78 }, { "date": "2026-11-05", "close": 404.4 }, { "date": "2026-11-06", "close": 449.04 }, { "date": "2026-11-09", "close": 508.58 }, { "date": "2026-11-10", "close": 515.21 }, { "date": "2026-11-11", "close": 552.9 }, { "date": "2026-11-12", "close": 585.3 }, { "date": "2026-11-13", "close": 534.06 }, { "date": "2026-11-16", "close": 504.28 }, { "date": "2026-11-17", "close": 503.41 }, { "date": "2026-11-18", "close": 530.14 }, { "date": "2026-11-19", "close": 489.19 }, { "date": "2026-11-20", "close": 424.39 }, { "date": "2026-11-23", "close": 453.46 }, { "date": "2026-11-24", "close": 413.27 }, { "date": "2026-11-25", "close": 406.03 }, { "date": "2026-11-27", "close": 424.54 }, { "date": "2026-11-30", "close": 427.78 }, { "date": "2026-12-01", "close": 463.7 }, { "date": "2026-12-02", "close": 457.75 }, { "date": "2026-12-03", "close": 490.43 }, { "date": "2026-12-04", "close": 451.14 }, { "date": "2026-12-07", "close": 428.69 }, { "date": "2026-12-08", "close": 418.96 }, { "date": "2026-12-09", "close": 437.85 }, { "date": "2026-12-10", "close": 407.45 }, { "date": "2026-12-11", "close": 420.28 }, { "date": "2026-12-14", "close": 408.5 }, { "date": "2026-12-15", "close": 415.79 }, { "date": "2026-12-16", "close": 454.45 }, { "date": "2026-12-17", "close": 507.18 }, { "date": "2026-12-18", "close": 512.84 }, { "date": "2026-12-21", "close": 504.94 }, { "date": "2026-12-22", "close": 475.64 }, { "date": "2026-12-23", "close": 487.62 }, { "date": "2026-12-24", "close": 481.1 } ],
       "quoteError": false,
       "newsError": false,
       "historyError": false,
-      "newsCollectedAt": "2026-12-23T11:15:26.433Z"
+      "newsCollectedAt": "2026-12-25T06:16:12.041Z"
     },
     {
       "id": "asts",
       "quote": {
-        "price": 30.12,
-        "changePercent": -8.25,
+        "price": 27.83,
+        "changePercent": -2.56,
         "currency": "USD",
-        "tradedAt": "2026-12-22T21:00:00.000Z",
-        "collectedAt": "2026-12-23T11:15:26.618Z",
+        "tradedAt": "2026-12-24T21:00:00.000Z",
+        "collectedAt": "2026-12-25T06:16:12.054Z",
         "marketStatus": "CLOSE",
         "sourceUrl": "https://m.stock.naver.com/worldstock/stock/ASTS.O/total"
       },
       "news": [
         {
-          "title": "Jim Cramer Saw “a Speculative Bubble” in Planet Labs. It’s Down 74% From Its May High. Time to Buy? - TIKR.com",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTlNhbjhqaXF4M0NiR1Q3M3djZGxVc2JyZkRlX2tRYjdBcWJRQUxaajVvREZ2S0YyR2NfcGtnUTNiaFBKM3BWX085QU1VUEZHVnZfSnpOaFlCb2xvdUJaY3FHdzhzZV9YNkxPSEs3anFYRDNySFZScjRQN1A3UE9YYnFiejJsejduNlY4VkY0a1psUFkyVEZpTXkxdnM0cXdIb05PSzQ5ZmkzTFB2REFBUDdZaHpUX3ZqT0NvWXl3?oc=5",
-          "publisher": "TIKR.com",
-          "publishedAt": "2026-12-21T18:43:42.000Z"
+          "title": "AST 스페이스모바일, 화요일 주가 8% 이상 떨어진 이유는?",
+          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNbF9samg2RDBvZzV1MzRlUjcxc0s3M2FwOXFBVlhxSWxCNzBsMlBVcjhvS2JHdUR0RjkxQmE3LVNxaE1LM25wSV9LVm94X0FONDlMLWVmcTBoZkxjSGxiZmhWdk9zUWtPb0RXZHZ3ajVGVThtdFdRZmtXZ0U5QnhCdDUyMmJnaE9Hb0o2R3M3Z3FfXzVsVW0xdC1hRFpNNWlZSG5sRzBRSDBCeG5hRWhiVEtMNnVndmVrN2ZMdmJnbzhnZmJ0SXRrcm4wdG81OFVWNVljMGxDSm1sSDBNWERHal9JaFliMnQyMkxUcWhEMXhPRGhmLUxXSXBpUGQwdWZ4MUlVMlZLYktacDBWSkFmd3FCN0ZKdWFaSnprTzJkM1laY0pEeTdJMG42LXVONGJyZFhMSkxMRVJ5dGNDT1lDZW52Q0F0UXh4RUZoVXNYY1BvMlU?oc=5",
+          "publisher": "Benzinga",
+          "publishedAt": "2026-12-23T02:05:18.000Z"
         },
         {
-          "title": "AI 법안이 '독점을 보호한다'고 트럼프 전 AI 책임자가 Anthropic에서 말했다. 이는 나스닥-100 데뷔에 대한 위험이다 - TIKR.com",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORWR2Z19yMzE5eGV0MktZMTVKUFZQV2tncG15SFIwb2NGeWRXWTRmT2s2MUdHLVhVcWhVeElBbkxVM3FvTmxROFlGZ3BvY3hmWkdnUTZCS05aN2hqZVRSTW00ZW9Fdng2TDJLRmxCZkVzS21iVkZ3Y094Szl2amZYS3RyV3BIVnZ1ZTBSSXBmTldVQ2UzeHdjMnVleTFweWhnVGNxaDdOWWI5QmZISjUtRmdBd21iaXJzSERyaVZrbGI2QVI4WmZ4UXhQMENBTlRfYXk0UndlM1E1VzF3?oc=5",
-          "publisher": "TIKR.com",
-          "publishedAt": "2026-12-21T18:43:42.000Z"
-        },
-        {
-          "title": "AST SpaceMobile Soars 25% as AT&T, T-Mobile, Verizon Venture Picks It for Satellites: “A New Era” - TIKR.com",
+          "title": "AST SpaceMobile Soars 25% as AT&T, T-Mobile, Verizon Venture Picks It for Satellites: “A New Era”",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUEV3dUpkV2F1N0ZkQnRaYWh0THk2a3pZd3U3X2pJRzhEQlFtU3hEQjZWeFFLUS1IZlUxN29Ba25XM3ByUW5PN3VGZGpVV0NJWUFoRmEyajhEQkVHWFFZbzR4Nzc3VW1BTEo4X1l4dlozdkx2SnMzUF8yeFhGZ1NEdmd0dHNRcTNXeEJnTldLQWRxbjR1TDJQamVJSjRpUWxkcFpmQXdxcHo1STB0Y2diNmY1RlhMdW9pbmo4?oc=5",
           "publisher": "TIKR.com",
           "publishedAt": "2026-12-21T15:45:54.000Z"
+        },
+        {
+          "title": "AST SpaceMobile 주가, 오늘 23% 급등한 이유는?",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IZE1CZl91VlJIQURyNjZrMWtoVXRxRXJ0MXR1dGpzYy1yc1A2OWxrV3dFS1JqQjlQQVZIS3BHX1FaZ2FxaTl1cWluSnItYlA3WnBjLWJHNlRQNFN1a0hpMW1hemNFZnNqQmQyRS02UEZjSXY1UjE4?oc=5",
+          "publisher": "Investing.com 한국어",
+          "publishedAt": "2026-12-21T14:37:00.000Z"
         }
       ],
-      "history": [ { "date": "2026-09-08", "close": 66.12 }, { "date": "2026-09-09", "close": 62.42 }, { "date": "2026-09-10", "close": 59.91 }, { "date": "2026-09-11", "close": 59.86 }, { "date": "2026-09-14", "close": 60 }, { "date": "2026-09-15", "close": 58.77 }, { "date": "2026-09-16", "close": 59.27 }, { "date": "2026-09-17", "close": 62.71 }, { "date": "2026-09-18", "close": 58.52 }, { "date": "2026-09-21", "close": 61.89 }, { "date": "2026-09-22", "close": 63.69 }, { "date": "2026-09-23", "close": 59.98 }, { "date": "2026-09-24", "close": 61.06 }, { "date": "2026-09-25", "close": 61.81 }, { "date": "2026-09-28", "close": 61 }, { "date": "2026-09-29", "close": 59.4 }, { "date": "2026-09-30", "close": 58.86 }, { "date": "2026-10-01", "close": 57.04 }, { "date": "2026-10-02", "close": 58.45 }, { "date": "2026-10-05", "close": 58.44 }, { "date": "2026-10-06", "close": 63.12 }, { "date": "2026-10-07", "close": 60.65 }, { "date": "2026-10-08", "close": 56.93 }, { "date": "2026-10-09", "close": 50.965 }, { "date": "2026-10-12", "close": 51.46 }, { "date": "2026-10-13", "close": 47.065 }, { "date": "2026-10-14", "close": 42.14 }, { "date": "2026-10-15", "close": 44.46 }, { "date": "2026-10-16", "close": 40.66 }, { "date": "2026-10-19", "close": 41.87 }, { "date": "2026-10-20", "close": 41.13 }, { "date": "2026-10-21", "close": 40.9 }, { "date": "2026-10-22", "close": 38.77 }, { "date": "2026-10-23", "close": 39.79 }, { "date": "2026-10-26", "close": 39.45 }, { "date": "2026-10-27", "close": 41.96 }, { "date": "2026-10-28", "close": 42.3 }, { "date": "2026-10-29", "close": 43.07 }, { "date": "2026-10-30", "close": 40.97 }, { "date": "2026-11-02", "close": 36.33 }, { "date": "2026-11-03", "close": 37.15 }, { "date": "2026-11-04", "close": 35.62 }, { "date": "2026-11-05", "close": 30.2 }, { "date": "2026-11-06", "close": 32.33 }, { "date": "2026-11-09", "close": 36.89 }, { "date": "2026-11-10", "close": 33.69 }, { "date": "2026-11-11", "close": 36.62 }, { "date": "2026-11-12", "close": 34.5 }, { "date": "2026-11-13", "close": 32.6 }, { "date": "2026-11-16", "close": 28.58 }, { "date": "2026-11-17", "close": 27.59 }, { "date": "2026-11-18", "close": 25.49 }, { "date": "2026-11-19", "close": 25.55 }, { "date": "2026-11-20", "close": 23.27 }, { "date": "2026-11-23", "close": 25.67 }, { "date": "2026-11-24", "close": 23.6 }, { "date": "2026-11-25", "close": 26.02 }, { "date": "2026-11-27", "close": 26.85 }, { "date": "2026-11-30", "close": 28.59 }, { "date": "2026-12-01", "close": 29.55 }, { "date": "2026-12-02", "close": 30.13 }, { "date": "2026-12-03", "close": 30.39 }, { "date": "2026-12-04", "close": 27.94 }, { "date": "2026-12-07", "close": 26.89 }, { "date": "2026-12-08", "close": 27.18 }, { "date": "2026-12-09", "close": 26.92 }, { "date": "2026-12-10", "close": 24.93 }, { "date": "2026-12-11", "close": 23.91 }, { "date": "2026-12-14", "close": 23.43 }, { "date": "2026-12-15", "close": 22.98 }, { "date": "2026-12-16", "close": 23.02 }, { "date": "2026-12-17", "close": 25.96 }, { "date": "2026-12-18", "close": 28.12 }, { "date": "2026-12-21", "close": 32.83 }, { "date": "2026-12-22", "close": 30.12 } ],
+      "history": [ { "date": "2026-09-08", "close": 66.12 }, { "date": "2026-09-09", "close": 62.42 }, { "date": "2026-09-10", "close": 59.91 }, { "date": "2026-09-11", "close": 59.86 }, { "date": "2026-09-14", "close": 60 }, { "date": "2026-09-15", "close": 58.77 }, { "date": "2026-09-16", "close": 59.27 }, { "date": "2026-09-17", "close": 62.71 }, { "date": "2026-09-18", "close": 58.52 }, { "date": "2026-09-21", "close": 61.89 }, { "date": "2026-09-22", "close": 63.69 }, { "date": "2026-09-23", "close": 59.98 }, { "date": "2026-09-24", "close": 61.06 }, { "date": "2026-09-25", "close": 61.81 }, { "date": "2026-09-28", "close": 61 }, { "date": "2026-09-29", "close": 59.4 }, { "date": "2026-09-30", "close": 58.86 }, { "date": "2026-10-01", "close": 57.04 }, { "date": "2026-10-02", "close": 58.45 }, { "date": "2026-10-05", "close": 58.44 }, { "date": "2026-10-06", "close": 63.12 }, { "date": "2026-10-07", "close": 60.65 }, { "date": "2026-10-08", "close": 56.93 }, { "date": "2026-10-09", "close": 50.965 }, { "date": "2026-10-12", "close": 51.46 }, { "date": "2026-10-13", "close": 47.065 }, { "date": "2026-10-14", "close": 42.14 }, { "date": "2026-10-15", "close": 44.46 }, { "date": "2026-10-16", "close": 40.66 }, { "date": "2026-10-19", "close": 41.87 }, { "date": "2026-10-20", "close": 41.13 }, { "date": "2026-10-21", "close": 40.9 }, { "date": "2026-10-22", "close": 38.77 }, { "date": "2026-10-23", "close": 39.79 }, { "date": "2026-10-26", "close": 39.45 }, { "date": "2026-10-27", "close": 41.96 }, { "date": "2026-10-28", "close": 42.3 }, { "date": "2026-10-29", "close": 43.07 }, { "date": "2026-10-30", "close": 40.97 }, { "date": "2026-11-02", "close": 36.33 }, { "date": "2026-11-03", "close": 37.15 }, { "date": "2026-11-04", "close": 35.62 }, { "date": "2026-11-05", "close": 30.2 }, { "date": "2026-11-06", "close": 32.33 }, { "date": "2026-11-09", "close": 36.89 }, { "date": "2026-11-10", "close": 33.69 }, { "date": "2026-11-11", "close": 36.62 }, { "date": "2026-11-12", "close": 34.5 }, { "date": "2026-11-13", "close": 32.6 }, { "date": "2026-11-16", "close": 28.58 }, { "date": "2026-11-17", "close": 27.59 }, { "date": "2026-11-18", "close": 25.49 }, { "date": "2026-11-19", "close": 25.55 }, { "date": "2026-11-20", "close": 23.27 }, { "date": "2026-11-23", "close": 25.67 }, { "date": "2026-11-24", "close": 23.6 }, { "date": "2026-11-25", "close": 26.02 }, { "date": "2026-11-27", "close": 26.85 }, { "date": "2026-11-30", "close": 28.59 }, { "date": "2026-12-01", "close": 29.55 }, { "date": "2026-12-02", "close": 30.13 }, { "date": "2026-12-03", "close": 30.39 }, { "date": "2026-12-04", "close": 27.94 }, { "date": "2026-12-07", "close": 26.89 }, { "date": "2026-12-08", "close": 27.18 }, { "date": "2026-12-09", "close": 26.92 }, { "date": "2026-12-10", "close": 24.93 }, { "date": "2026-12-11", "close": 23.91 }, { "date": "2026-12-14", "close": 23.43 }, { "date": "2026-12-15", "close": 22.98 }, { "date": "2026-12-16", "close": 23.02 }, { "date": "2026-12-17", "close": 25.96 }, { "date": "2026-12-18", "close": 28.12 }, { "date": "2026-12-21", "close": 32.83 }, { "date": "2026-12-22", "close": 30.12 }, { "date": "2026-12-23", "close": 28.56 }, { "date": "2026-12-24", "close": 27.83 } ],
       "quoteError": false,
       "newsError": false,
       "historyError": false,
-      "newsCollectedAt": "2026-12-23T11:15:26.904Z"
+      "newsCollectedAt": "2026-12-25T06:16:12.448Z"
     },
     {
       "id": "hanmi",
       "quote": {
-        "price": 168700,
-        "changePercent": 0.36,
+        "price": 165100,
+        "changePercent": -1.84,
         "currency": "KRW",
-        "tradedAt": "2026-12-23T11:14:22.000Z",
-        "collectedAt": "2026-12-23T11:15:26.603Z",
+        "tradedAt": "2026-12-24T06:30:00.000Z",
+        "collectedAt": "2026-12-25T06:16:12.055Z",
         "marketStatus": "CLOSE",
-        "sourceUrl": "https://m.stock.naver.com/domestic/stock/042700/total"
+        "sourceUrl": "https://m.stock.naver.com/domestic/stock/042700/price"
       },
       "news": [
         {
-          "title": "이재용 주식재산 39조로 국내 1위 지켜, 최태원 조현준도 10위권 신규 진입 - 비즈니스포스트",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvZWlsaWRZSmVUVWpKZDVTZTVNNHByTDZsb0RCNWVJdFNJUGRqMHNLdWdiRm9ZcFZ1MFc3R2RmZGQ3dFZONzZBc3QyYzBJS2FLV18zUFlmUURUM1VEdkh4UVpidGRlcmpCeDBpcjlYZkotQkU?oc=5",
-          "publisher": "비즈니스포스트",
-          "publishedAt": "2026-12-23T07:03:21.000Z"
+          "title": "[마감분석] 한미반도체, 16만 4900원에 마감… 전일 대비 1.96% 하락",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FQVg4VVFubHotLWNUbHBKeVllbWF0UDJoTWc1cjI3QktlQ1NsVkhoVFJOLXRhd290N0NTbk4zVDU0Z01MTDZ3cm9aaw?oc=5",
+          "publisher": "재경일보",
+          "publishedAt": "2026-12-24T08:06:39.000Z"
         },
         {
-          "title": "이재용 회장 주식가치 증가 1위…올해 14조원 불어 - 코리아리포트",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLenpXLUFXU1czbGItVjlKb01QRHJUWnk5dzU5WGI3SThrZHE4V01OTGJQR1hCLTJFMUNDdEtFWElaMzNEOHd6U1dwYUEzYzM1OGZmdmY3dHVDdnc2YlBmanFMZ05qMmpxejhZTXR3RnU?oc=5",
-          "publisher": "코리아리포트",
-          "publishedAt": "2026-12-23T02:04:15.000Z"
+          "title": "[마감분석] 한미반도체, 1.84% 내린 16만5100원 마감",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50MGJNMTM0VEhHZmNkS2czY2dZcHp3VzlqcXZpY2l4eEw4X21WRGtzamlGYUN2alFNM1lYcUN6Zk01YjloRGJ2R3Q5UQ?oc=5",
+          "publisher": "재경일보",
+          "publishedAt": "2026-12-24T06:57:10.000Z"
         },
         {
-          "title": "올해 주식 부호 100명 가치 18조↑… 이재용 39조 1위 - 서울경제",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LcG04NnI5ZGYtdmRFQU1xTHR6MWkxSnJkM2xnbzJqTHE2M1RzbkxIWi1UT2tuc3luYXNGS0czeUlMTkR0X2dMZmw2aFcyNjVyQUHSAVNBVV95cUxON1VzM2hyRzY3UUhzR2xMWVlYVk1Lbm4xVWFIU1lpdnBkR1p4eGhqd0hFT01UTUtCNFZpdWNwekRUMmFJRkNsal9mX1RZTm1Ta0NVYw?oc=5",
-          "publisher": "서울경제",
-          "publishedAt": "2026-12-23T01:41:38.000Z"
+          "title": "[특징주] 한미반도체, 장중 1%대 하락하며 16만5700원 기록",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1TFRZdjNqVFc0MHo5eGFKRGowd0ZpNnpvOE9TMHdaZS1NT0pkTmNJbXA1TEd6ZTlMUG5EcHpXS2kzelh2al9OZVdsQQ?oc=5",
+          "publisher": "재경일보",
+          "publishedAt": "2026-12-24T04:04:04.000Z"
         }
       ],
-      "history": [ { "date": "2026-09-08", "close": 244500 }, { "date": "2026-09-09", "close": 250500 }, { "date": "2026-09-10", "close": 253000 }, { "date": "2026-09-11", "close": 231000 }, { "date": "2026-09-14", "close": 226000 }, { "date": "2026-09-15", "close": 225000 }, { "date": "2026-09-16", "close": 226500 }, { "date": "2026-09-17", "close": 228000 }, { "date": "2026-09-18", "close": 235000 }, { "date": "2026-09-21", "close": 239000 }, { "date": "2026-09-22", "close": 240500 }, { "date": "2026-09-23", "close": 243000 }, { "date": "2026-09-28", "close": 233000 }, { "date": "2026-09-29", "close": 252000 }, { "date": "2026-09-30", "close": 258000 }, { "date": "2026-10-01", "close": 268000 }, { "date": "2026-10-02", "close": 272000 }, { "date": "2026-10-06", "close": 279000 }, { "date": "2026-10-07", "close": 264000 }, { "date": "2026-10-08", "close": 263000 }, { "date": "2026-10-12", "close": 248000 }, { "date": "2026-10-13", "close": 230000 }, { "date": "2026-10-14", "close": 217500 }, { "date": "2026-10-15", "close": 186700 }, { "date": "2026-10-16", "close": 210500 }, { "date": "2026-10-19", "close": 216500 }, { "date": "2026-10-20", "close": 196000 }, { "date": "2026-10-21", "close": 203000 }, { "date": "2026-10-22", "close": 191200 }, { "date": "2026-10-23", "close": 188500 }, { "date": "2026-10-26", "close": 184700 }, { "date": "2026-10-27", "close": 193600 }, { "date": "2026-10-28", "close": 205500 }, { "date": "2026-10-29", "close": 194600 }, { "date": "2026-10-30", "close": 181300 }, { "date": "2026-11-02", "close": 192100 }, { "date": "2026-11-03", "close": 183300 }, { "date": "2026-11-04", "close": 187100 }, { "date": "2026-11-05", "close": 168100 }, { "date": "2026-11-06", "close": 163300 }, { "date": "2026-11-09", "close": 157500 }, { "date": "2026-11-10", "close": 171700 }, { "date": "2026-11-11", "close": 186700 }, { "date": "2026-11-12", "close": 179600 }, { "date": "2026-11-13", "close": 182400 }, { "date": "2026-11-16", "close": 169000 }, { "date": "2026-11-17", "close": 164400 }, { "date": "2026-11-18", "close": 169800 }, { "date": "2026-11-19", "close": 171900 }, { "date": "2026-11-20", "close": 151600 }, { "date": "2026-11-23", "close": 154100 }, { "date": "2026-11-24", "close": 155800 }, { "date": "2026-11-25", "close": 143000 }, { "date": "2026-11-26", "close": 148400 }, { "date": "2026-11-27", "close": 160800 }, { "date": "2026-11-30", "close": 168400 }, { "date": "2026-12-01", "close": 175800 }, { "date": "2026-12-02", "close": 171900 }, { "date": "2026-12-03", "close": 182500 }, { "date": "2026-12-04", "close": 170200 }, { "date": "2026-12-07", "close": 167500 }, { "date": "2026-12-08", "close": 170200 }, { "date": "2026-12-09", "close": 170600 }, { "date": "2026-12-10", "close": 169300 }, { "date": "2026-12-11", "close": 160800 }, { "date": "2026-12-14", "close": 162700 }, { "date": "2026-12-15", "close": 162100 }, { "date": "2026-12-16", "close": 171900 }, { "date": "2026-12-17", "close": 180500 }, { "date": "2026-12-18", "close": 177400 }, { "date": "2026-12-21", "close": 179600 }, { "date": "2026-12-22", "close": 166900 }, { "date": "2026-12-23", "close": 168700 } ],
+      "history": [ { "date": "2026-09-08", "close": 244500 }, { "date": "2026-09-09", "close": 250500 }, { "date": "2026-09-10", "close": 253000 }, { "date": "2026-09-11", "close": 231000 }, { "date": "2026-09-14", "close": 225000 }, { "date": "2026-09-15", "close": 222500 }, { "date": "2026-09-16", "close": 226000 }, { "date": "2026-09-17", "close": 225500 }, { "date": "2026-09-18", "close": 236000 }, { "date": "2026-09-21", "close": 236500 }, { "date": "2026-09-22", "close": 240000 }, { "date": "2026-09-23", "close": 243500 }, { "date": "2026-09-28", "close": 234500 }, { "date": "2026-09-29", "close": 252000 }, { "date": "2026-09-30", "close": 256500 }, { "date": "2026-10-01", "close": 268500 }, { "date": "2026-10-02", "close": 272000 }, { "date": "2026-10-06", "close": 278000 }, { "date": "2026-10-07", "close": 264500 }, { "date": "2026-10-08", "close": 267000 }, { "date": "2026-10-12", "close": 248500 }, { "date": "2026-10-13", "close": 229000 }, { "date": "2026-10-14", "close": 217500 }, { "date": "2026-10-15", "close": 192200 }, { "date": "2026-10-16", "close": 210000 }, { "date": "2026-10-19", "close": 212000 }, { "date": "2026-10-20", "close": 199900 }, { "date": "2026-10-21", "close": 203000 }, { "date": "2026-10-22", "close": 191200 }, { "date": "2026-10-23", "close": 191000 }, { "date": "2026-10-26", "close": 184000 }, { "date": "2026-10-27", "close": 191400 }, { "date": "2026-10-28", "close": 203500 }, { "date": "2026-10-29", "close": 196900 }, { "date": "2026-10-30", "close": 182700 }, { "date": "2026-11-02", "close": 191700 }, { "date": "2026-11-03", "close": 180000 }, { "date": "2026-11-04", "close": 186100 }, { "date": "2026-11-05", "close": 169100 }, { "date": "2026-11-06", "close": 161400 }, { "date": "2026-11-09", "close": 160700 }, { "date": "2026-11-10", "close": 173400 }, { "date": "2026-11-11", "close": 184000 }, { "date": "2026-11-12", "close": 181900 }, { "date": "2026-11-13", "close": 181700 }, { "date": "2026-11-16", "close": 169700 }, { "date": "2026-11-17", "close": 165300 }, { "date": "2026-11-18", "close": 167700 }, { "date": "2026-11-19", "close": 172400 }, { "date": "2026-11-20", "close": 153800 }, { "date": "2026-11-23", "close": 150800 }, { "date": "2026-11-24", "close": 163600 }, { "date": "2026-11-25", "close": 147300 }, { "date": "2026-11-26", "close": 147700 }, { "date": "2026-11-27", "close": 161200 }, { "date": "2026-11-30", "close": 167900 }, { "date": "2026-12-01", "close": 173400 }, { "date": "2026-12-02", "close": 176500 }, { "date": "2026-12-03", "close": 183200 }, { "date": "2026-12-04", "close": 169100 }, { "date": "2026-12-07", "close": 167500 }, { "date": "2026-12-08", "close": 171000 }, { "date": "2026-12-09", "close": 171500 }, { "date": "2026-12-10", "close": 170400 }, { "date": "2026-12-11", "close": 158900 }, { "date": "2026-12-14", "close": 164900 }, { "date": "2026-12-15", "close": 162900 }, { "date": "2026-12-16", "close": 171300 }, { "date": "2026-12-17", "close": 179600 }, { "date": "2026-12-18", "close": 177800 }, { "date": "2026-12-21", "close": 179800 }, { "date": "2026-12-22", "close": 168100 }, { "date": "2026-12-23", "close": 168200 }, { "date": "2026-12-24", "close": 165100 } ],
       "quoteError": false,
       "newsError": false,
       "historyError": false,
-      "newsCollectedAt": "2026-12-23T11:15:26.997Z"
+      "newsCollectedAt": "2026-12-25T06:16:12.491Z"
     },
     {
       "id": "rklb",
       "quote": {
-        "price": 56.24,
-        "changePercent": -7.98,
+        "price": 56.44,
+        "changePercent": -1.66,
         "currency": "USD",
-        "tradedAt": "2026-12-22T21:00:00.000Z",
-        "collectedAt": "2026-12-23T11:15:26.617Z",
+        "tradedAt": "2026-12-24T21:00:00.000Z",
+        "collectedAt": "2026-12-25T06:16:12.056Z",
         "marketStatus": "CLOSE",
         "sourceUrl": "https://m.stock.naver.com/worldstock/stock/RKLB.O/total"
       },
       "news": [
         {
-          "title": "[서학개미 레이더] 로켓랩, 위성 제작·발사 맡았다…급유 실험은 9개월 - 코인리더스",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1HeXNvc0NicnBWLUhBeGV5QW81QmlrUzktVnpsMnU0YmFDVnRGNHFlc1NtQWRkakRyZ1A1ZF9RNmc3Ql9xelZ4Nkt3?oc=5",
-          "publisher": "코인리더스",
-          "publishedAt": "2026-12-23T10:16:05.000Z"
-        },
-        {
-          "title": "로켓랩, NASA 액체산소 극저온 시험위성 'LOXSAT' 발사…일렉트론 104번째 - 제민일보",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OSmN0a2tvLWVlcEU0bXp1UGlBZzBVR3pUdk85YVRycnhRZWR4OExabm1qUEstb09OT3JBOWFjSlJlNmEwUzVMb1UyeEFQZzYzRHJmYjFpaVFZRjZmNWk2bkhxc2JWVVE?oc=5",
+          "title": "로켓랩 주가 56.44달러로 후퇴…위성통신 사업 확대에도 변동성 지속",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43MjhmMFoyazFnOTR4QWl2Um5PcnhMR3FadlptVTQtdmZhQWxUeUtqMFVMWUFpazBUV2czUWNoTjg1ZHlPakVqdkZpcGhFbmtjeXFKNWNxRy1ObWVXY2Q1aEV1UGNEYXM?oc=5",
           "publisher": "제민일보",
-          "publishedAt": "2026-12-23T02:31:19.000Z"
+          "publishedAt": "2026-12-25T02:07:06.000Z"
         },
         {
-          "title": "정향우 기획처 기조실장 14.8억·박홍기 국민경제자문회의지원단장 5.7억 [재산공개] - 뉴시스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HajIyS2ZBTkZfclh3RnNweHhDY0xzSWNWREptWG9KeUhHWDFzYmJiLTV4d2p1U1Awd0IyVGJWVHBTQlFNZGhvQUlPUGVINzVhLWZKS1ZVMEt3MFRvT1NqQtIBeEFVX3lxTE9mRmNRSDJHXzJtTjNhMmlKZDFaejNqNHZPQ2w3MlNBZnpDMEFJaXhZeU1zLTFCT25GNkhLYzJ5U0Q0ZExxcUJtTkk5SFZxRTk0UFV5Mm1ycEQyWENLX3lCM1AxQnJRSnhJRERTSDdob3FiRzV5b01BZQ?oc=5",
-          "publisher": "뉴시스",
-          "publishedAt": "2026-12-22T15:00:00.000Z"
+          "title": "Rocket Lab Is Down 26% in a Year. What Will It Take to Get RKLB Stock Back to $75?",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPanhKbnEzWFpXUDlwLUt0SWh2YVhWNHVFaGcwWlU0N3FvOW5UUzA2S0VLZ3hPTzZiUTNqR29RaHhjZ3BVQ05fMWFrLW44dWZCV3FOdERhcUtkRFEtZDI0VEd1RkEwVFpCOXRWdlNJZXI5bHFNUjNuUHdjV1dtdUpZcDlUb25oRnNPRGpOeGxRMkZZbGttc0NteVpvSDFDcHJudlJDNGhkeXU3TTg?oc=5",
+          "publisher": "TIKR.com",
+          "publishedAt": "2026-12-24T23:47:05.000Z"
+        },
+        {
+          "title": "로켓 랩(RKLB)은 이리듐(Iridium) 거래 이후에도 공정 가치 이하 수준을 유지할 수 있을까?",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZmZPcmpqRjhTZzBka0Q0Y2ZUamJkLVZjUWtDbXlpUFlkc0RlcFl1b2czcXU0VHppRmxrd3VpQ08xcm10Ukh6UFZoMktnZjgydEZoQXlndmpnbFJLby1veTJKYmRGU1dUM2ZFMzF4cm42Yk1tYnJPV0tjenZ6b3ZGSWtZbFRHcjBaLXJXN0JmZWItNUpuWkIyetIBngFBVV95cUxPMVp1UjlzZm9lY1RfakJ2X3R2ekxTcFNPZGZOTTZ0ZERES3JUSVM2enFLTDN6aUF2ZDVYT0FfUExqWWJvT3dSOUYyTjNQOWh0SUFjTnAxcVJtMEpUbngxWjVCaXh2NzcwMjFGOENzcHRqYXJzWE9Xa2M4SDl6NVpoTGVPTnV4eTY0QmxpUkV6aGowQ096empXc3V2ODlxQQ?oc=5",
+          "publisher": "Simply Wall St",
+          "publishedAt": "2026-12-24T07:15:03.000Z"
         }
       ],
-      "history": [ { "date": "2026-09-08", "close": 65.87 }, { "date": "2026-09-09", "close": 63.07 }, { "date": "2026-09-10", "close": 61.96 }, { "date": "2026-09-11", "close": 62.95 }, { "date": "2026-09-14", "close": 62.55 }, { "date": "2026-09-15", "close": 63.55 }, { "date": "2026-09-16", "close": 63.7 }, { "date": "2026-09-17", "close": 67.82 }, { "date": "2026-09-18", "close": 64.57 }, { "date": "2026-09-21", "close": 69.89 }, { "date": "2026-09-22", "close": 71.98 }, { "date": "2026-09-23", "close": 70.31 }, { "date": "2026-09-24", "close": 73.61 }, { "date": "2026-09-25", "close": 73.95 }, { "date": "2026-09-28", "close": 72.19 }, { "date": "2026-09-29", "close": 69.7 }, { "date": "2026-09-30", "close": 69.68 }, { "date": "2026-10-01", "close": 70.46 }, { "date": "2026-10-02", "close": 73.92 }, { "date": "2026-10-05", "close": 73.02 }, { "date": "2026-10-06", "close": 75.06 }, { "date": "2026-10-07", "close": 71.92 }, { "date": "2026-10-08", "close": 68.4 }, { "date": "2026-10-09", "close": 68.21 }, { "date": "2026-10-12", "close": 65.71 }, { "date": "2026-10-13", "close": 64.22 }, { "date": "2026-10-14", "close": 59.18 }, { "date": "2026-10-15", "close": 55.25 }, { "date": "2026-10-16", "close": 50.84 }, { "date": "2026-10-19", "close": 51.36 }, { "date": "2026-10-20", "close": 50.9 }, { "date": "2026-10-21", "close": 53.67 }, { "date": "2026-10-22", "close": 51.22 }, { "date": "2026-10-23", "close": 52.6 }, { "date": "2026-10-26", "close": 53.82 }, { "date": "2026-10-27", "close": 58.31 }, { "date": "2026-10-28", "close": 58.6 }, { "date": "2026-10-29", "close": 59.1 }, { "date": "2026-10-30", "close": 54.73 }, { "date": "2026-11-02", "close": 52.07 }, { "date": "2026-11-03", "close": 54.43 }, { "date": "2026-11-04", "close": 52.37 }, { "date": "2026-11-05", "close": 45.99 }, { "date": "2026-11-06", "close": 53.07 }, { "date": "2026-11-09", "close": 58.86 }, { "date": "2026-11-10", "close": 62.71 }, { "date": "2026-11-11", "close": 66.15 }, { "date": "2026-11-12", "close": 64.07 }, { "date": "2026-11-13", "close": 61.53 }, { "date": "2026-11-16", "close": 57.37 }, { "date": "2026-11-17", "close": 55.05 }, { "date": "2026-11-18", "close": 53.07 }, { "date": "2026-11-19", "close": 50.99 }, { "date": "2026-11-20", "close": 45.42 }, { "date": "2026-11-23", "close": 49.63 }, { "date": "2026-11-24", "close": 45.98 }, { "date": "2026-11-25", "close": 47.02 }, { "date": "2026-11-27", "close": 50.88 }, { "date": "2026-11-30", "close": 54.27 }, { "date": "2026-12-01", "close": 58.19 }, { "date": "2026-12-02", "close": 58.56 }, { "date": "2026-12-03", "close": 60.13 }, { "date": "2026-12-04", "close": 55.93 }, { "date": "2026-12-07", "close": 54.49 }, { "date": "2026-12-08", "close": 57.14 }, { "date": "2026-12-09", "close": 58.06 }, { "date": "2026-12-10", "close": 56.67 }, { "date": "2026-12-11", "close": 55.84 }, { "date": "2026-12-14", "close": 56.92 }, { "date": "2026-12-15", "close": 57.02 }, { "date": "2026-12-16", "close": 53.79 }, { "date": "2026-12-17", "close": 56.75 }, { "date": "2026-12-18", "close": 59.93 }, { "date": "2026-12-21", "close": 61.12 }, { "date": "2026-12-22", "close": 56.24 } ],
+      "history": [ { "date": "2026-09-08", "close": 65.87 }, { "date": "2026-09-09", "close": 63.07 }, { "date": "2026-09-10", "close": 61.96 }, { "date": "2026-09-11", "close": 62.95 }, { "date": "2026-09-14", "close": 62.55 }, { "date": "2026-09-15", "close": 63.55 }, { "date": "2026-09-16", "close": 63.7 }, { "date": "2026-09-17", "close": 67.82 }, { "date": "2026-09-18", "close": 64.57 }, { "date": "2026-09-21", "close": 69.89 }, { "date": "2026-09-22", "close": 71.98 }, { "date": "2026-09-23", "close": 70.31 }, { "date": "2026-09-24", "close": 73.61 }, { "date": "2026-09-25", "close": 73.95 }, { "date": "2026-09-28", "close": 72.19 }, { "date": "2026-09-29", "close": 69.7 }, { "date": "2026-09-30", "close": 69.68 }, { "date": "2026-10-01", "close": 70.46 }, { "date": "2026-10-02", "close": 73.92 }, { "date": "2026-10-05", "close": 73.02 }, { "date": "2026-10-06", "close": 75.06 }, { "date": "2026-10-07", "close": 71.92 }, { "date": "2026-10-08", "close": 68.4 }, { "date": "2026-10-09", "close": 68.21 }, { "date": "2026-10-12", "close": 65.71 }, { "date": "2026-10-13", "close": 64.22 }, { "date": "2026-10-14", "close": 59.18 }, { "date": "2026-10-15", "close": 55.25 }, { "date": "2026-10-16", "close": 50.84 }, { "date": "2026-10-19", "close": 51.36 }, { "date": "2026-10-20", "close": 50.9 }, { "date": "2026-10-21", "close": 53.67 }, { "date": "2026-10-22", "close": 51.22 }, { "date": "2026-10-23", "close": 52.6 }, { "date": "2026-10-26", "close": 53.82 }, { "date": "2026-10-27", "close": 58.31 }, { "date": "2026-10-28", "close": 58.6 }, { "date": "2026-10-29", "close": 59.1 }, { "date": "2026-10-30", "close": 54.73 }, { "date": "2026-11-02", "close": 52.07 }, { "date": "2026-11-03", "close": 54.43 }, { "date": "2026-11-04", "close": 52.37 }, { "date": "2026-11-05", "close": 45.99 }, { "date": "2026-11-06", "close": 53.07 }, { "date": "2026-11-09", "close": 58.86 }, { "date": "2026-11-10", "close": 62.71 }, { "date": "2026-11-11", "close": 66.15 }, { "date": "2026-11-12", "close": 64.07 }, { "date": "2026-11-13", "close": 61.53 }, { "date": "2026-11-16", "close": 57.37 }, { "date": "2026-11-17", "close": 55.05 }, { "date": "2026-11-18", "close": 53.07 }, { "date": "2026-11-19", "close": 50.99 }, { "date": "2026-11-20", "close": 45.42 }, { "date": "2026-11-23", "close": 49.63 }, { "date": "2026-11-24", "close": 45.98 }, { "date": "2026-11-25", "close": 47.02 }, { "date": "2026-11-27", "close": 50.88 }, { "date": "2026-11-30", "close": 54.27 }, { "date": "2026-12-01", "close": 58.19 }, { "date": "2026-12-02", "close": 58.56 }, { "date": "2026-12-03", "close": 60.13 }, { "date": "2026-12-04", "close": 55.93 }, { "date": "2026-12-07", "close": 54.49 }, { "date": "2026-12-08", "close": 57.14 }, { "date": "2026-12-09", "close": 58.06 }, { "date": "2026-12-10", "close": 56.67 }, { "date": "2026-12-11", "close": 55.84 }, { "date": "2026-12-14", "close": 56.92 }, { "date": "2026-12-15", "close": 57.02 }, { "date": "2026-12-16", "close": 53.79 }, { "date": "2026-12-17", "close": 56.75 }, { "date": "2026-12-18", "close": 59.93 }, { "date": "2026-12-21", "close": 61.12 }, { "date": "2026-12-22", "close": 56.24 }, { "date": "2026-12-23", "close": 57.395 }, { "date": "2026-12-24", "close": 56.44 } ],
       "quoteError": false,
       "newsError": false,
       "historyError": false,
-      "newsCollectedAt": "2026-12-23T11:15:27.013Z"
+      "newsCollectedAt": "2026-12-25T06:16:12.444Z"
     },
     {
       "id": "nvda",
       "quote": {
-        "price": 134.93,
-        "changePercent": -4.6,
+        "price": 141.83,
+        "changePercent": 0.72,
         "currency": "USD",
-        "tradedAt": "2026-12-22T21:00:00.000Z",
-        "collectedAt": "2026-12-23T11:15:27.034Z",
+        "tradedAt": "2026-12-24T21:00:00.000Z",
+        "collectedAt": "2026-12-25T06:16:12.491Z",
         "marketStatus": "CLOSE",
         "sourceUrl": "https://m.stock.naver.com/worldstock/stock/NVDA.O/total"
       },
       "news": [
         {
-          "title": "Nvidia, 2026년 148건의 투자 유치 라운드에 최소 700억 달러 투자 - Unite.AI",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTUEwRlVJc2hvWWJkYTVmejZqdTJxYktOVlM0SHdwZW1paGxyMXhRbEZhMTFwbHF2TWNEVERSUTExTXY0UkFvY0tTNU44Qk1uUW1Gb2p2d1pnbzZFSUJMTkVUY011Mk1jMlRtNHR3TUtfMTR0WS1KUTh1NWU5YjVxVGl0WHdHZndFOUNTWVRrYw?oc=5",
-          "publisher": "Unite.AI",
-          "publishedAt": "2026-12-23T10:10:03.000Z"
+          "title": "엔비디아 주가, 오늘 상승하는 이유는?",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNS1h1dUg1Yk1QMGV5Q3plNjJnSnBObGpveGlObWUycW1nRk5ldFQ0LWVhdkJKUzAwSUR5RGg2cHVuSEg1QVdFMkJkYmFhZEhuTV81bjQxdFQyWTdDNnFwS3VvWW5PQ1ZkZW5nYVlRMjV4aHJoNEdB?oc=5",
+          "publisher": "Investing.com 한국어",
+          "publishedAt": "2026-12-24T15:09:00.000Z"
         },
         {
-          "title": "엔비디아 주가 오늘 왜 하락했나? 칩 수출 법안·S&P 신용등급 강등 - FinanceFeeds",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85X1I5TTdyXzFWMHdyTjlNdXAtTWdwMEFNUU5PRjdFdFp5a1d0d3h0dU1ucVlleEtpSmptVEY2TmFZeDRiLU1UU3AxS1ZqdkVfOU9aanZyb2FaY2xQVmZLUnd6QUh2MkU5SDR0NWNmaG1qZw?oc=5",
+          "title": "엔비디아 주가 상승 이유: 스페이스X 2500억 달러 칩 보고서",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95a1ZZMXM4MFk2cUpNWWNkNXhacC1NcktqU0J3U3ZVdTBpN1EtVS1GYkE5Qm05ZmVqeFR0dEE4STV1TGJvUTVoZ0FTZDZVdTBUVWp3dDd6czNJa3FBVzUtTzhST3l6QXBDYm1pQ01HSnVUZHZrZ0FPUHBR?oc=5",
           "publisher": "FinanceFeeds",
-          "publishedAt": "2026-12-23T07:55:51.000Z"
+          "publishedAt": "2026-12-24T14:31:14.000Z"
         },
         {
-          "title": "\"엔비디아에 새 CEO 필요…MS 출신 파커 CCO 추천\" - 연합인포맥스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZMk43enhBeUdCZG5JZE1tS0VSQ2licFVZbG41MXJZZkJZeDBhYTBxeDJiZUpvb3BBLUFIdHB5S3NoNkZvZlBTOTJYNzc2MWVkU1VXV3VfVVlSdGwxYXdQcDhqYjVVcXNXbnZvd1JmeU4?oc=5",
-          "publisher": "연합인포맥스",
-          "publishedAt": "2026-12-23T01:04:46.000Z"
+          "title": "엔비디아 주가, 오늘 반등한 이유는?",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tamthVFg0b3dDRnlBS2dVR0ZFVTdVTDh1Zl9aTlhnQkgzS2tDcDdsM2dPeFRoSHdzN2h4eFcxOHFaTXVnOGt2clVkWEtvWmdWVVk5ZmY0clJoT0VLMHluQ2VWdmpoZjZfWlJoRnZ3a2hEWmlLbG1j?oc=5",
+          "publisher": "Investing.com 한국어",
+          "publishedAt": "2026-12-23T20:26:00.000Z"
         }
       ],
-      "history": [ { "date": "2026-09-08", "close": 225.73 }, { "date": "2026-09-09", "close": 223.67 }, { "date": "2026-09-10", "close": 218.36 }, { "date": "2026-09-11", "close": 218.29 }, { "date": "2026-09-14", "close": 210.96 }, { "date": "2026-09-15", "close": 212.17 }, { "date": "2026-09-16", "close": 213.9 }, { "date": "2026-09-17", "close": 219.34 }, { "date": "2026-09-18", "close": 222.27 }, { "date": "2026-09-21", "close": 227.38 }, { "date": "2026-09-22", "close": 228.87 }, { "date": "2026-09-23", "close": 225.51 }, { "date": "2026-09-24", "close": 224.58 }, { "date": "2026-09-25", "close": 225.07 }, { "date": "2026-09-28", "close": 228.86 }, { "date": "2026-09-29", "close": 227.21 }, { "date": "2026-09-30", "close": 228.38 }, { "date": "2026-10-01", "close": 230.86 }, { "date": "2026-10-02", "close": 233.95 }, { "date": "2026-10-05", "close": 238.9 }, { "date": "2026-10-06", "close": 239.24 }, { "date": "2026-10-07", "close": 237.47 }, { "date": "2026-10-08", "close": 230.48 }, { "date": "2026-10-09", "close": 229.28 }, { "date": "2026-10-12", "close": 226.32 }, { "date": "2026-10-13", "close": 228.52 }, { "date": "2026-10-14", "close": 221.3 }, { "date": "2026-10-15", "close": 217.23 }, { "date": "2026-10-16", "close": 214.13 }, { "date": "2026-10-19", "close": 217.09 }, { "date": "2026-10-20", "close": 216.47 }, { "date": "2026-10-21", "close": 221.97 }, { "date": "2026-10-22", "close": 212.21 }, { "date": "2026-10-23", "close": 210.96 }, { "date": "2026-10-26", "close": 216 }, { "date": "2026-10-27", "close": 217.94 }, { "date": "2026-10-28", "close": 215.38 }, { "date": "2026-10-29", "close": 213.66 }, { "date": "2026-10-30", "close": 204.64 }, { "date": "2026-11-02", "close": 202.06 }, { "date": "2026-11-03", "close": 206.69 }, { "date": "2026-11-04", "close": 200.13 }, { "date": "2026-11-05", "close": 181.6 }, { "date": "2026-11-06", "close": 186.64 }, { "date": "2026-11-09", "close": 178.67 }, { "date": "2026-11-10", "close": 168.89 }, { "date": "2026-11-11", "close": 173.73 }, { "date": "2026-11-12", "close": 166.19 }, { "date": "2026-11-13", "close": 162.85 }, { "date": "2026-11-16", "close": 156.14 }, { "date": "2026-11-17", "close": 155.46 }, { "date": "2026-11-18", "close": 150.96 }, { "date": "2026-11-19", "close": 145.98 }, { "date": "2026-11-20", "close": 125.53 }, { "date": "2026-11-23", "close": 165.05 }, { "date": "2026-11-24", "close": 155.38 }, { "date": "2026-11-25", "close": 149.3 }, { "date": "2026-11-27", "close": 150.49 }, { "date": "2026-11-30", "close": 152.55 }, { "date": "2026-12-01", "close": 156.67 }, { "date": "2026-12-02", "close": 151.72 }, { "date": "2026-12-03", "close": 150.57 }, { "date": "2026-12-04", "close": 138.81 }, { "date": "2026-12-07", "close": 130.87 }, { "date": "2026-12-08", "close": 129.86 }, { "date": "2026-12-09", "close": 132.82 }, { "date": "2026-12-10", "close": 125.57 }, { "date": "2026-12-11", "close": 127.53 }, { "date": "2026-12-14", "close": 123.62 }, { "date": "2026-12-15", "close": 119.22 }, { "date": "2026-12-16", "close": 123.28 }, { "date": "2026-12-17", "close": 137.77 }, { "date": "2026-12-18", "close": 141.22 }, { "date": "2026-12-21", "close": 141.44 }, { "date": "2026-12-22", "close": 134.93 } ],
+      "history": [ { "date": "2026-09-08", "close": 225.73 }, { "date": "2026-09-09", "close": 223.67 }, { "date": "2026-09-10", "close": 218.36 }, { "date": "2026-09-11", "close": 218.29 }, { "date": "2026-09-14", "close": 210.96 }, { "date": "2026-09-15", "close": 212.17 }, { "date": "2026-09-16", "close": 213.9 }, { "date": "2026-09-17", "close": 219.34 }, { "date": "2026-09-18", "close": 222.27 }, { "date": "2026-09-21", "close": 227.38 }, { "date": "2026-09-22", "close": 228.87 }, { "date": "2026-09-23", "close": 225.51 }, { "date": "2026-09-24", "close": 224.58 }, { "date": "2026-09-25", "close": 225.07 }, { "date": "2026-09-28", "close": 228.86 }, { "date": "2026-09-29", "close": 227.21 }, { "date": "2026-09-30", "close": 228.38 }, { "date": "2026-10-01", "close": 230.86 }, { "date": "2026-10-02", "close": 233.95 }, { "date": "2026-10-05", "close": 238.9 }, { "date": "2026-10-06", "close": 239.24 }, { "date": "2026-10-07", "close": 237.47 }, { "date": "2026-10-08", "close": 230.48 }, { "date": "2026-10-09", "close": 229.28 }, { "date": "2026-10-12", "close": 226.32 }, { "date": "2026-10-13", "close": 228.52 }, { "date": "2026-10-14", "close": 221.3 }, { "date": "2026-10-15", "close": 217.23 }, { "date": "2026-10-16", "close": 214.13 }, { "date": "2026-10-19", "close": 217.09 }, { "date": "2026-10-20", "close": 216.47 }, { "date": "2026-10-21", "close": 221.97 }, { "date": "2026-10-22", "close": 212.21 }, { "date": "2026-10-23", "close": 210.96 }, { "date": "2026-10-26", "close": 216 }, { "date": "2026-10-27", "close": 217.94 }, { "date": "2026-10-28", "close": 215.38 }, { "date": "2026-10-29", "close": 213.66 }, { "date": "2026-10-30", "close": 204.64 }, { "date": "2026-11-02", "close": 202.06 }, { "date": "2026-11-03", "close": 206.69 }, { "date": "2026-11-04", "close": 200.13 }, { "date": "2026-11-05", "close": 181.6 }, { "date": "2026-11-06", "close": 186.64 }, { "date": "2026-11-09", "close": 178.67 }, { "date": "2026-11-10", "close": 168.89 }, { "date": "2026-11-11", "close": 173.73 }, { "date": "2026-11-12", "close": 166.19 }, { "date": "2026-11-13", "close": 162.85 }, { "date": "2026-11-16", "close": 156.14 }, { "date": "2026-11-17", "close": 155.46 }, { "date": "2026-11-18", "close": 150.96 }, { "date": "2026-11-19", "close": 145.98 }, { "date": "2026-11-20", "close": 125.53 }, { "date": "2026-11-23", "close": 165.05 }, { "date": "2026-11-24", "close": 155.38 }, { "date": "2026-11-25", "close": 149.3 }, { "date": "2026-11-27", "close": 150.49 }, { "date": "2026-11-30", "close": 152.55 }, { "date": "2026-12-01", "close": 156.67 }, { "date": "2026-12-02", "close": 151.72 }, { "date": "2026-12-03", "close": 150.57 }, { "date": "2026-12-04", "close": 138.81 }, { "date": "2026-12-07", "close": 130.87 }, { "date": "2026-12-08", "close": 129.86 }, { "date": "2026-12-09", "close": 132.82 }, { "date": "2026-12-10", "close": 125.57 }, { "date": "2026-12-11", "close": 127.53 }, { "date": "2026-12-14", "close": 123.62 }, { "date": "2026-12-15", "close": 119.22 }, { "date": "2026-12-16", "close": 123.28 }, { "date": "2026-12-17", "close": 137.77 }, { "date": "2026-12-18", "close": 141.22 }, { "date": "2026-12-21", "close": 141.44 }, { "date": "2026-12-22", "close": 134.93 }, { "date": "2026-12-23", "close": 140.81 }, { "date": "2026-12-24", "close": 141.83 } ],
       "quoteError": false,
       "newsError": false,
       "historyError": false,
-      "newsCollectedAt": "2026-12-23T11:15:27.582Z"
+      "newsCollectedAt": "2026-12-25T06:16:13.209Z"
     }
   ]
 }

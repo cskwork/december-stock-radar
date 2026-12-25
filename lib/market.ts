@@ -17,8 +17,8 @@ const given = async (snapshot: MarketSnapshot) => snapshot;
 // the same, so every `shared(...)` reads and writes one entry.
 const shared = (source: () => Promise<MarketSnapshot>) => unstable_cache(
   source,
-  // Bump the version when the snapshot shape grows, so a deploy never serves the old shape for a day.
-  ['december-market-v2'],
+  // Bump the version when the snapshot shape, the price basis or the news rules change, so a deploy never serves the old one for a day.
+  ['december-market-v4'],
   { revalidate: 86400, tags: [TAG] },
 );
 

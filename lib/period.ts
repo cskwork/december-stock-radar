@@ -40,6 +40,12 @@ export function periodRecord(history: DailyClose[] | undefined, window: PeriodWi
   };
 }
 
+/** Move over the last `days` trading days, or null while the record is shorter than that. */
+export function recentMove(closes: DailyClose[], days = 5): { base: DailyClose; latest: DailyClose; changePercent: number } | null {
+  const base = closes.at(-1 - days); const latest = closes.at(-1);
+  return base && latest ? { base, latest, changePercent: percentChange(base.close, latest.close) } : null;
+}
+
 /** Index of the close nearest to a calendar day; ties go to the earlier day. */
 export function nearestCloseIndex(closes: DailyClose[], day: number): number {
   let best = 0;

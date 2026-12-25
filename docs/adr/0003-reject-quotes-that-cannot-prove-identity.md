@@ -19,6 +19,8 @@ The quote endpoints are undocumented, and US and KR stocks use different URLs an
 
 Added 2026-12-23: the daily-close feed does not name its stock at all. `normalizeHistory` accepts it only when one of the last five closes is within 1% of the validated quote's price or of the previous close that quote implies. If the quote was rejected, the history is rejected too.
 
+Added 2026-12-25: the Korean daily table is proven against the quote as the provider sent it, before `lib/korea.ts` replaces an after-market price with the regular close from that same table. Proving it against the replaced price would be circular.
+
 ## Consequences
 
 - A provider change shows up as `quoteError` instead of a wrong number.

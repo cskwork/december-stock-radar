@@ -113,7 +113,7 @@ A restrained palette: one cover yellow, carbon ink, pencil gray, and two market-
 - **Cloth Tape** (#1b1b19): cover bottom edge, entry pane top edge, tape labels, selected rank chip, progress fill.
 
 ### Secondary
-- **Highlighter** (#fff3b0): selected ledger row, "다음에 확인할 것" box, button hover.
+- **Highlighter** (#fff3b0): selected ledger row, "앞으로 확인할 것" box, button hover.
 - **Yellow Wash** (#fffae0): the observed-data block and row hover.
 
 ### Neutral
@@ -147,7 +147,7 @@ A restrained palette: one cover yellow, carbon ink, pencil gray, and two market-
 
 ## Layout
 
-A centered shell (max 1344px, 32px side padding; 24px under 1050px; 18px under 760px). Desktop is a 7:5 ledger/entry split with a 36px gutter; the entry pane is sticky (top 16px) and scrolls internally at viewport height from 1051px up. Under 760px the ledger stands alone and the entry opens in place below it (deep links open it directly). The body grid is 24px minor / 120px major; spacing follows it loosely (15px row padding, 22-26px block gaps, 44-56px before the method section).
+A centered shell (max 1344px, 32px side padding; 24px under 1050px; 18px under 760px). Desktop is a 7:5 ledger/entry split with a 36px gutter; the entry flows with the page to its end, and the ledger stays pinned (top 12px) from 761px up with rows sized to the window height so all ten fit. Opening an entry brings its name to the top without moving the ledger. Under 760px the ledger stands alone and the entry opens in place below it (deep links open it directly). The body grid is 24px minor / 120px major; spacing follows it loosely (15px row padding, 22-26px block gaps, 44-56px before the method section).
 
 ## Elevation & Depth
 
@@ -168,10 +168,10 @@ Square corners everywhere (radius 0). Borders are 1px carbon ink for controls an
 Notebook index tabs joined edge to edge above the ledger's 2px top rule. The active tab is Cover Yellow and rises 3px; counts in 12px pencil gray.
 
 ### Ledger rows
-Grid of rank chip / name + symbol + sector / change since the watch began / price + daily change / chevron. Under 1050px the period change moves below the name. Rank chip is a 34x28 outlined square; selected turns cloth tape with yellow numerals and the row fills Highlighter. Arrow keys, Home and End move through rows.
+Grid of rank chip / name + symbol + sector / change since the watch began / price + daily change / chevron. Under 896px the period change moves below the name. Rank chip is a 34x28 outlined square; selected turns cloth tape with yellow numerals and the row fills Highlighter. Arrow keys, Home and End move through rows.
 
 ### Period chart
-One ink line of daily closes, 2px, with a dashed pencil line at the starting close and a dotted amber line at the review date. The axis always runs to the horizon date, and the days not yet observed stay blank. The readout above the chart follows the pointer, touch or arrow keys; the same closes are in a table below it. Positions are SVG attributes because the CSP blocks inline styles.
+One ink line of daily closes, 2px, with a dashed pencil line at the starting close and a dotted amber line at the review date. The axis always runs to the horizon date, and the days not yet observed stay blank. The figure above the chart always states the latest change. The readout below it follows the pointer, touch or arrow keys and links to a news search for that day; the same closes are in a table below it. Positions are SVG attributes because the CSP blocks inline styles.
 
 ### Comparison
 All ten stocks on one percentage scale, grouped by shared business cycle. A gray bar spans the lowest to highest close, and a dot marks the latest close in red (up) or blue (down) with the signed number beside it.
@@ -180,7 +180,7 @@ All ten stocks on one percentage scale, grouped by shared business cycle. A gray
 Inline bordered labels for collection and review times. Fresh = solid ink border; delayed = dashed amber border over the hatch pattern.
 
 ### Entry pane (signature component)
-10px tape top edge, entry-number tag, market/symbol, risk tag. Then "관찰한 것" (yellow-wash block with price, change, trade time, source), then "해석한 것" (summary, thesis, risk, what to check next), then dated sources and headlines. Changing entries replays a 280ms ease-out from 72% opacity; reduced motion removes it. The URL carries `?stock=<id>` so entries are shareable and back/forward works.
+10px tape top edge, entry-number tag, market/symbol, risk tag. A comparison control sits above them. Then "관찰한 것" (yellow-wash block with price, change, trade time, linked source), "최근 움직임과 관련 기사" (recent move and headlines), the period record, then "해석한 것" (summary, thesis, risk, what to check next, schedules whose day has passed in a dashed box, word meanings), then dated sources. On phones the name, price and close button stay pinned. Changing entries replays a 280ms ease-out from 72% opacity; reduced motion removes it. The URL carries `?stock=<id>` so entries are shareable and back/forward works.
 
 ## Do's and Don'ts
 
